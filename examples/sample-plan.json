@@ -1,0 +1,140 @@
+{
+  "slug": "belajar-pakai-ai-tanpa-menyalin",
+  "title": "Cara pakai AI untuk belajar tanpa sekadar menyalin jawaban",
+  "topic": "Belajar dengan AI tanpa menyalin",
+  "tool": "AI Tutor",
+  "sections": [
+    "MASALAH",
+    "CARA",
+    "PROMPT",
+    "HASIL"
+  ],
+  "sources": [
+    {
+      "title": "Katadata: Bagaimana Belajar Menggunakan AI agar Tidak Sekadar Menyalin Jawaban",
+      "url": "https://katadata.co.id/lifestyle/edukasi/6aba338c56052/bagaimana-belajar-menggunakan-ai-agar-tidak-sekadar-menyalin-jawaban"
+    }
+  ],
+  "caption": "Pakai AI untuk belajar itu boleh, asal kamu yang berpikir. Tiga langkah di video ini membuat AI jadi tutor, bukan tukang jawab. Kamu biasanya pakai AI untuk apa? Tulis di komentar.",
+  "hashtags": [
+    "belajarai",
+    "tipsbelajar",
+    "aiindonesia",
+    "edukasi",
+    "produktivitas"
+  ],
+  "scenes": [
+    {
+      "section": "MASALAH",
+      "theme": "cream",
+      "label": "belajar dengan ai",
+      "narration": "Kamu pakai AI cuma buat *menyalin* jawaban? Pantas saja belajarmu tidak nambah, padahal waktumu sudah habis.",
+      "visual": {
+        "type": "title",
+        "big": "AI JADI TUTOR",
+        "sub": "bukan tukang jawab",
+        "chip": "TIPS BELAJAR"
+      }
+    },
+    {
+      "section": "MASALAH",
+      "theme": "cream",
+      "label": "masalah",
+      "narration": "Menyalin jawaban itu cepat, tapi otakmu tidak ikut bekerja. Hasilnya tugas selesai, tapi besoknya kamu lupa lagi. Itu bukan belajar, itu cuma memindahkan teks.",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "title": "Menyalin",
+          "items": [
+            "Cepat selesai",
+            "Tidak paham",
+            "Lupa besok"
+          ]
+        },
+        "right": {
+          "title": "Belajar",
+          "items": [
+            "Lebih lambat",
+            "Paham konsep",
+            "Ingat lama"
+          ]
+        }
+      }
+    },
+    {
+      "section": "CARA",
+      "theme": "navy",
+      "label": "cara kerja",
+      "narration": "Triknya sederhana. Minta AI *bertanya* kepadamu, bukan menjawab untukmu. Dengan begitu AI berperan sebagai tutor.",
+      "visual": {
+        "type": "flow",
+        "from": "Kamu",
+        "fromSub": "pertanyaan belajar",
+        "via": "AI TUTOR",
+        "to": [
+          "Jelaskan",
+          "Kuis",
+          "Koreksi"
+        ]
+      }
+    },
+    {
+      "section": "CARA",
+      "theme": "navy",
+      "label": "tiga langkah",
+      "narration": "Pertama, jelaskan dulu topiknya dengan kata-katamu sendiri. Kedua, minta AI mengujimu lewat beberapa pertanyaan. Ketiga, minta koreksi atas jawabanmu, bukan jawaban jadinya.",
+      "visual": {
+        "type": "steps",
+        "items": [
+          "Jelaskan dengan kata sendiri",
+          "Minta AI mengujimu",
+          "Minta koreksi, bukan jawaban"
+        ]
+      }
+    },
+    {
+      "section": "PROMPT",
+      "theme": "cream",
+      "label": "prompt siap pakai",
+      "narration": "Tempel prompt ini. Jelaskan topik ini ke aku, lalu ajukan tiga pertanyaan satu per satu, tanpa memberi jawabannya.",
+      "visual": {
+        "type": "terminal",
+        "title": "prompt",
+        "lines": [
+          {
+            "text": "Kamu tutor sabar."
+          },
+          {
+            "text": "Ajukan 3 pertanyaan tentang topik ini,"
+          },
+          {
+            "text": "satu per satu. Jangan beri jawaban.",
+            "dim": true
+          }
+        ],
+        "note": "salin, tempel, mulai belajar"
+      }
+    },
+    {
+      "section": "HASIL",
+      "theme": "purple",
+      "label": "hasilnya",
+      "narration": "Dengan cara ini kamu jadi *paham*. Kamu mengingat lebih lama karena kamu yang berpikir, dan AI hanya membantu mengarahkan.",
+      "visual": {
+        "type": "kinetic",
+        "word": "PAHAM",
+        "sub": "bukan sekadar selesai"
+      }
+    },
+    {
+      "section": "HASIL",
+      "theme": "navy",
+      "label": "ringkasan",
+      "narration": "Jadi, jangan minta AI mengerjakan tugasmu. Minta AI menguji pemahamanmu. Simpan video ini, lalu coba malam ini. Wajib *follow*, dan tulis di komentar kamu belajar apa.",
+      "visual": {
+        "type": "cta",
+        "sub": "simpan video ini"
+      }
+    }
+  ]
+}

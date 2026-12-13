@@ -1,0 +1,7 @@
+[
+  { "id": "tool-gratis", "desc": "Tool/repo open source atau gratis yang berguna untuk developer dan pelajar (contoh format: satu tool GitHub, apa itu, cara kerja, cara setup 2-3 perintah)." },
+  { "id": "tips-ai", "desc": "Tips memakai AI secara praktis dan jujur untuk belajar/kerja: prompt siap pakai, kebiasaan yang benar, kesalahan umum." },
+  { "id": "konsep-tech", "desc": "Konsep teknologi dijelaskan sederhana dengan analogi: API, token, context window, RAG, MCP, Git, DNS, enkripsi, dsb." },
+  { "id": "keamanan-digital", "desc": "Keamanan digital praktis untuk pengguna awam: password manager, 2FA, phishing, permission aplikasi, backup." },
+  { "id": "karier-skill", "desc": "Skill dan kebiasaan belajar teknologi bagi pemula: roadmap singkat, cara membangun portofolio, cara membaca dokumentasi." }
+]

@@ -1,0 +1,87 @@
+# Produksi 1 video edukasi per hari: riset ide (AI + web) -> naskah + cek fakta -> suara -> render -> jadwal Buffer.
+# Cron 00:00 UTC = 07:00 WIB. Video tayang jam config.json > buffer.postTimeWIB (default 19:00 WIB).
+# AMAN SECARA DEFAULT: tanpa variabel repo AUTOPOST_ENABLED=true, run terjadwal hanya membuat video (artifact) dan TIDAK memposting.
+# Secrets: ANTHROPIC_API_KEY, BUFFER_TOKEN.
+name: daily-video
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: "true = jadwalkan ke Buffer; false = hanya render (cek hasil di Artifacts)"
+        type: choice
+        default: "false"
+        options: ["false", "true"]
+      idea:
+        description: "ID ide dari ideas/backlog.json (kosong = pilih otomatis / riset baru)"
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: daily-video
+  cancel-in-progress: false
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      BUFFER_TOKEN: ${{ secrets.BUFFER_TOKEN }}
+      GH_TOKEN: ${{ github.token }}
+      IDEA: ${{ inputs.idea }}
+      PUBLISH: ${{ github.event_name == 'workflow_dispatch' && inputs.publish || vars.AUTOPOST_ENABLED || 'false' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Cek secrets
+        run: |
+          miss=""
+          [ -n "$ANTHROPIC_API_KEY" ] || miss="$miss ANTHROPIC_API_KEY"
+          if [ "$PUBLISH" = true ]; then [ -n "$BUFFER_TOKEN" ] || miss="$miss BUFFER_TOKEN"; fi
+          if [ -n "$miss" ]; then echo "::error::Secret belum diisi:$miss (Settings > Secrets and variables > Actions)"; exit 1; fi
+          echo "Mode publikasi: $PUBLISH"
+      - name: Install ffmpeg, TTS, Chromium
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install --quiet edge-tts faster-whisper numpy
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+      - name: Cek koneksi Buffer
+        if: env.PUBLISH == 'true'
+        run: node -e "import('./scripts/publish.mjs').then(async m=>console.log(JSON.stringify(await m.checkBuffer())))"
+      - name: Buat video
+        id: make
+        run: |
+          ARGS=""
+          [ "$PUBLISH" = true ] || ARGS="--no-publish"
+          [ -z "$IDEA" ] || ARGS="$ARGS --idea $IDEA"
+          node scripts/daily.mjs $ARGS
+      - name: Simpan video sebagai artifact
+        if: always() && steps.make.outputs.slug != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.make.outputs.slug }}
+          path: |
+            out/${{ steps.make.outputs.slug }}/video.mp4
+            out/${{ steps.make.outputs.slug }}/cover.png
+            videos/${{ steps.make.outputs.slug }}/post.json
+      - name: Commit naskah, backlog, riwayat (hanya bila sukses, supaya ide gagal bisa dicoba lagi)
+        if: success()
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ideas data videos
+          git diff --cached --quiet && exit 0
+          git commit -qm "daily: ${{ steps.make.outputs.slug || 'update' }}"
+          git pull --rebase -q origin main && git push -q origin HEAD:main
+      - name: Bersihkan branch render > 7 hari
+        if: env.PUBLISH == 'true'
+        run: |
+          cutoff=$(date -u -d '7 days ago' +%Y%m%d)
+          for b in $(git ls-remote --heads origin 'renders-2*' | sed 's#.*refs/heads/##'); do
+            d=${b#renders-}; d=${d:0:8}
+            if [[ "$d" =~ ^[0-9]{8}$ ]] && [ "$d" -lt "$cutoff" ]; then git push -q origin --delete "$b" || true; fi
+          done

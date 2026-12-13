@@ -1,0 +1,16 @@
+{
+  "name": "abidin-videokonten",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Produksi otomatis video edukasi vertikal 9:16 (riset ide -> naskah -> suara -> render -> jadwal Buffer)",
+  "scripts": {
+    "research": "node scripts/research.mjs",
+    "plan": "node scripts/write-plan.mjs",
+    "daily": "node scripts/daily.mjs",
+    "test": "node scripts/daily.mjs --plan examples/sample-plan.json --fake-voice --no-publish --out out/test"
+  },
+  "dependencies": {
+    "playwright": "1.49.1"
+  }
+}

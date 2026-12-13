@@ -1,0 +1,32 @@
+# Isi ulang backlog ide dengan riset AI + web (tiap Senin 06:00 WIB). Daily juga meriset sendiri bila backlog habis.
+name: research-ideas
+on:
+  schedule:
+    - cron: "0 23 * * 0"
+  workflow_dispatch:
+    inputs:
+      count:
+        description: "Jumlah ide yang dicari"
+        default: "8"
+permissions:
+  contents: write
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: |
+          [ -n "$ANTHROPIC_API_KEY" ] || { echo "::error::Secret ANTHROPIC_API_KEY belum diisi"; exit 1; }
+          node scripts/research.mjs --count "${{ inputs.count || '8' }}"
+      - name: Commit backlog
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ideas
+          git diff --cached --quiet && exit 0
+          git commit -qm "research: backlog ide"
+          git pull --rebase -q origin main && git push -q origin HEAD:main

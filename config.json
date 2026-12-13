@@ -1,0 +1,18 @@
+{
+  "channel": {
+    "name": "ABIDIN AI",
+    "handle": "@m_abidin177",
+    "language": "id",
+    "persona": "kamu",
+    "disclosure": "Dibuat dengan bantuan AI. Informasi umum untuk edukasi."
+  },
+  "voice": { "edge": "id-ID-ArdiNeural", "rate": "+6%" },
+  "video": { "width": 1080, "height": 1920, "fps": 30, "maxSeconds": 75, "targetWords": [135, 185] },
+  "model": "claude-sonnet-5-5",
+  "buffer": {
+    "organizationId": "6aa230e9587825eda2cf9c75",
+    "channels": { "instagram": "6afccbd5ece6dfde5ffef86d" },
+    "postTimeWIB": "19:00"
+  },
+  "repo": "06051gmbdg-prog/Abidin-videokonten"
+}
