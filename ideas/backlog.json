@@ -1,1 +1,299 @@
-[]
+[
+  {
+    "id": "20261213-001",
+    "status": "used",
+    "researched_at": "2026-12-13",
+    "topic": "GitDiagram: ubah repo GitHub jadi diagram arsitektur",
+    "tool": "GitDiagram",
+    "pillar": "tool-gratis",
+    "hook": "Ganti satu kata di URL GitHub, kodenya langsung tergambar",
+    "angle": "Cara memahami repo orang lain dengan cepat lewat diagram interaktif: ganti 'hub' menjadi 'diagram' di URL, lalu jelaskan cara membacanya dan cara menjalankannya sendiri dengan 2 perintah clone.",
+    "why_now": "Repo ini muncul di daftar GitHub Trending 10 Des 2026 dan baru menambahkan fitur video penjelasan satu menit serta server MCP. Cocok untuk pelajar yang mau belajar dari kode open source.",
+    "score": 9,
+    "facts": [
+      {
+        "claim": "GitDiagram membuat diagram arsitektur interaktif gratis untuk codebase GitHub, plus video penjelasan satu menit.",
+        "source_url": "https://github.com/ahmedkhaleel2004/gitdiagram"
+      },
+      {
+        "claim": "Cara pakainya: ganti 'hub' dengan 'diagram' di URL repositori GitHub mana pun.",
+        "source_url": "https://github.com/ahmedkhaleel2004/gitdiagram"
+      },
+      {
+        "claim": "Repositori privat bisa dipakai dengan GitHub token lewat tombol Private Repos di header.",
+        "source_url": "https://github.com/ahmedkhaleel2004/gitdiagram"
+      },
+      {
+        "claim": "Diagram bisa diekspor sebagai PNG atau disalin sebagai sumber Mermaid.",
+        "source_url": "https://github.com/ahmedkhaleel2004/gitdiagram"
+      },
+      {
+        "claim": "Agen AI bisa memakainya lewat server MCP atau versi Markdown dari diagram.",
+        "source_url": "https://github.com/ahmedkhaleel2004/gitdiagram"
+      }
+    ],
+    "sources": [
+      {
+        "title": "GitHub - ahmedkhaleel2004/gitdiagram",
+        "url": "https://github.com/ahmedkhaleel2004/gitdiagram"
+      },
+      {
+        "title": "GitHub Trending Dec 10, 2026: Agent Memory, Gateways, Dev Tools",
+        "url": "https://startupcorners.com/digest/devtools-digest-2026-12-10"
+      }
+    ],
+    "used_slug": "20261213-gitdiagram-repo-jadi-diagram"
+  },
+  {
+    "id": "20261213-002",
+    "status": "new",
+    "researched_at": "2026-12-13",
+    "topic": "age: enkripsi file lewat terminal dalam 3 perintah",
+    "tool": "age",
+    "pillar": "tool-gratis",
+    "hook": "Enkripsi file rahasiamu tanpa konfigurasi ribet, cuma 3 perintah",
+    "angle": "Perkenalkan age sebagai tool enkripsi file yang sengaja minim opsi, lalu demo membuat kunci, mengenkripsi, dan mendekripsi, dengan analogi gembok dan kunci.",
+    "why_now": "age muncul di daftar GitHub Trending 5 Des 2026. Topik enkripsi juga evergreen untuk pemula yang menyimpan file sensitif sebelum diunggah ke cloud.",
+    "score": 8,
+    "facts": [
+      {
+        "claim": "age adalah tool enkripsi file yang sederhana, modern, dan aman, sekaligus format dan library Go.",
+        "source_url": "https://github.com/FiloSottile/age/blob/main/README.md"
+      },
+      {
+        "claim": "Fitur utamanya: kunci eksplisit, keamanan post-quantum, tanpa opsi konfigurasi, dan komposisi ala UNIX.",
+        "source_url": "https://github.com/FiloSottile/age/blob/main/README.md"
+      },
+      {
+        "claim": "Contoh dari README: age-keygen -o key.txt membuat kunci, lalu age -r <public key> mengenkripsi dan age --decrypt -i key.txt mendekripsi.",
+        "source_url": "https://github.com/FiloSottile/age/blob/main/README.md"
+      },
+      {
+        "claim": "Di Windows, instalasi lewat perintah: winget install --id FiloSottile.age.",
+        "source_url": "https://github.com/FiloSottile/age"
+      },
+      {
+        "claim": "Mode passphrase tersedia: age -p secrets.txt > secrets.txt.age untuk mengenkripsi dan age -d untuk mendekripsi.",
+        "source_url": "https://github.com/FiloSottile/age"
+      }
+    ],
+    "sources": [
+      {
+        "title": "age/README.md - FiloSottile/age",
+        "url": "https://github.com/FiloSottile/age/blob/main/README.md"
+      },
+      {
+        "title": "GitHub - FiloSottile/age",
+        "url": "https://github.com/FiloSottile/age"
+      },
+      {
+        "title": "GitHub Trending Dec 5, 2026: AI Agents, Video Tools, Security",
+        "url": "https://startupcorners.com/digest/devtools-digest-2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "20261213-003",
+    "status": "new",
+    "researched_at": "2026-12-13",
+    "topic": "MCP: colokan USB-C untuk AI",
+    "tool": "Model Context Protocol (MCP)",
+    "pillar": "konsep-tech",
+    "hook": "Kenapa semua AI tiba-tiba bisa terhubung ke aplikasimu?",
+    "angle": "Jelaskan MCP dengan analogi USB-C: satu standar agar aplikasi AI bisa menyambung ke file, database, dan tool. Bedakan host, client, dan server secara sederhana.",
+    "why_now": "Banyak repo trending minggu ini yang menyebut MCP, dan spesifikasi MCP versi 2026-07-28 membuat protokolnya stateless.",
+    "score": 9,
+    "facts": [
+      {
+        "claim": "MCP adalah standar open-source untuk menghubungkan aplikasi AI ke sistem eksternal.",
+        "source_url": "https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro"
+      },
+      {
+        "claim": "Dokumentasi resmi memakai analogi USB-C untuk menjelaskan MCP.",
+        "source_url": "https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro"
+      },
+      {
+        "claim": "Arsitekturnya: host bisa terhubung ke banyak server, dengan MCP Client menjaga koneksi 1:1 ke server.",
+        "source_url": "https://github.com/modelcontextprotocol/docs/blob/main/introduction.mdx"
+      },
+      {
+        "claim": "Server MCP dapat menawarkan Resources, Prompts, dan Tools.",
+        "source_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/docs/specification/2026-07-28/index.mdx"
+      },
+      {
+        "claim": "MCP adalah protokol stateless: semua informasi untuk memproses request ada di dalam request itu sendiri.",
+        "source_url": "https://modelcontextprotocol.io/specification/2026-07-28/basic"
+      }
+    ],
+    "sources": [
+      {
+        "title": "What is the Model Context Protocol (MCP)?",
+        "url": "https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro"
+      },
+      {
+        "title": "MCP Introduction (docs repo)",
+        "url": "https://github.com/modelcontextprotocol/docs/blob/main/introduction.mdx"
+      },
+      {
+        "title": "MCP Specification 2026-07-28",
+        "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/docs/specification/2026-07-28/index.mdx"
+      },
+      {
+        "title": "MCP Specification Overview",
+        "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic"
+      }
+    ]
+  },
+  {
+    "id": "20261213-004",
+    "status": "new",
+    "researched_at": "2026-12-13",
+    "topic": "Kenapa AI 'lupa' di chat yang kepanjangan",
+    "tool": "",
+    "pillar": "tips-ai",
+    "hook": "AI-mu mendadak pikun? Ini penyebabnya, bukan salah prompt",
+    "angle": "Jelaskan context window sebagai meja kerja yang ukurannya terbatas, lalu beri kebiasaan praktis: mulai chat baru per topik, ringkas dulu, dan taruh info penting di awal atau akhir.",
+    "why_now": "Model dengan jendela konteks besar makin banyak diiklankan, tetapi riset terbaru menunjukkan kualitas bisa turun ketika input makin panjang. Pemula perlu tahu cara memakainya dengan jujur dan realistis.",
+    "score": 8,
+    "facts": [
+      {
+        "claim": "Context window adalah jumlah maksimum informasi (token) yang bisa dipakai model dalam satu request, termasuk instruksi, riwayat percakapan, dan dokumen.",
+        "source_url": "https://www.snowflake.com/en/artificial-intelligence/natural-language-processing/large-language-models/context-window/"
+      },
+      {
+        "claim": "Context berbeda dari memori permanen: setelah panggilan model selesai, context window tidak menyimpan interaksi untuk request berikutnya.",
+        "source_url": "https://www.snowflake.com/en/artificial-intelligence/natural-language-processing/large-language-models/context-window/"
+      },
+      {
+        "claim": "Jika token melebihi context window, bagian awal input dapat terpotong atau diabaikan.",
+        "source_url": "https://arxiv.org/pdf/2605.16538"
+      },
+      {
+        "claim": "Performa model bisa menurun saat input makin panjang, meskipun teksnya secara teknis masih muat di jendela.",
+        "source_url": "https://arxiv.org/pdf/2605.16538"
+      },
+      {
+        "claim": "Satu token kira-kira empat karakter teks bahasa Inggris.",
+        "source_url": "https://arxiv.org/pdf/2605.16538"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Context Windows: How Much Context Does an LLM Really Need? (Snowflake)",
+        "url": "https://www.snowflake.com/en/artificial-intelligence/natural-language-processing/large-language-models/context-window/"
+      },
+      {
+        "title": "LLMs in Qualitative Research: Opportunities, Limitations, and Practical Considerations (arXiv)",
+        "url": "https://arxiv.org/pdf/2605.16538"
+      },
+      {
+        "title": "What Is a Context Window in an LLM? (VDF)",
+        "url": "https://vdf.ai/resources/context-window/"
+      }
+    ]
+  },
+  {
+    "id": "20261213-005",
+    "status": "new",
+    "researched_at": "2026-12-13",
+    "topic": "Passkey vs password + SMS: mana yang tahan phishing?",
+    "tool": "Passkeys (FIDO/WebAuthn)",
+    "pillar": "keamanan-digital",
+    "hook": "Kode OTP SMS-mu ternyata masih bisa dicuri phishing",
+    "angle": "Bandingkan password, kode SMS, dan passkey. Jelaskan secara sederhana kenapa passkey terikat ke domain asli dan tidak bisa dipakai di situs palsu, lalu ajak penonton mengaktifkannya di akun penting.",
+    "why_now": "Panduan CISA/NIST soal autentikasi tahan-phishing makin banyak dibahas pada 2026, dan passkey kini didukung luas di browser serta OS utama.",
+    "score": 9,
+    "facts": [
+      {
+        "claim": "CISA dan FBI merilis Secure by Demand Guide yang menekankan autentikasi tahan-phishing dan passkey secara default.",
+        "source_url": "https://fidoalliance.org/cisa-secure-by-demand-guide-phishing-resistant-authentication-passkeys-by-default/"
+      },
+      {
+        "claim": "NIST menegaskan synced passkey memenuhi level jaminan AAL2, sedangkan device-bound passkey memenuhi AAL3.",
+        "source_url": "https://fidoalliance.org/cisa-secure-by-demand-guide-phishing-resistant-authentication-passkeys-by-default/"
+      },
+      {
+        "claim": "Browser menolak penggunaan passkey di situs yang tidak sah, sehingga passkey tahan phishing.",
+        "source_url": "https://www.corbado.com/blog/cisa-passkeys-authentication"
+      },
+      {
+        "claim": "Menurut ringkasan panduan CISA, FIDO2/WebAuthn dan MFA berbasis PKI tahan phishing, sedangkan SMS dan push tidak.",
+        "source_url": "https://quantakrypto.com/knowledge/cisa-phishing-resistant-mfa-and-secure-our-world"
+      },
+      {
+        "claim": "NIST menyatakan autentikator yang memerlukan input kode manual tidak dianggap tahan phishing.",
+        "source_url": "https://dev.to/rokkhe/passkeys-and-phishing-resistant-mfa-from-scratch-what-they-are-and-how-a-small-team-rolls-them-out-2dba"
+      }
+    ],
+    "sources": [
+      {
+        "title": "CISA Secure by Demand Guide (FIDO Alliance)",
+        "url": "https://fidoalliance.org/cisa-secure-by-demand-guide-phishing-resistant-authentication-passkeys-by-default/"
+      },
+      {
+        "title": "CISA Authentication and Passkeys: Why MFA is Not Enough (Corbado)",
+        "url": "https://www.corbado.com/blog/cisa-passkeys-authentication"
+      },
+      {
+        "title": "CISA on phishing-resistant MFA and Secure Our World",
+        "url": "https://quantakrypto.com/knowledge/cisa-phishing-resistant-mfa-and-secure-our-world"
+      },
+      {
+        "title": "Passkeys and phishing-resistant MFA from scratch (DEV Community)",
+        "url": "https://dev.to/rokkhe/passkeys-and-phishing-resistant-mfa-from-scratch-what-they-are-and-how-a-small-team-rolls-them-out-2dba"
+      }
+    ]
+  },
+  {
+    "id": "20261213-006",
+    "status": "new",
+    "researched_at": "2026-12-13",
+    "topic": "Cara membaca dokumentasi MDN tanpa pusing",
+    "tool": "MDN Web Docs",
+    "pillar": "karier-skill",
+    "hook": "Berhenti nonton tutorial, mulai baca dokumentasi seperti ini",
+    "angle": "Ajarkan cara membaca halaman MDN secara efisien: cari lewat search, baca ringkasan dulu, lalu contoh kode. Tidak perlu membaca semuanya. Tutup dengan jalur belajar dari modul Getting started.",
+    "why_now": "Evergreen dan sangat relevan di era AI: pemula perlu bisa memeriksa jawaban AI ke sumber resmi. Halaman Learn web development MDN diperbarui baru-baru ini.",
+    "score": 8,
+    "facts": [
+      {
+        "claim": "MDN Learn menyediakan tutorial terstruktur untuk keterampilan inti front-end developer, lengkap dengan tantangan dan sumber lanjutan.",
+        "source_url": "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+      },
+      {
+        "claim": "Modul Getting started berisi tutorial setup dan konsep dasar untuk pemula yang belum pernah coding.",
+        "source_url": "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+      },
+      {
+        "claim": "Materi ini dirancang membawa dari 'pemula' ke 'nyaman', bukan ke 'ahli', agar siap memakai sumber lanjutan seperti bagian lain MDN.",
+        "source_url": "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+      },
+      {
+        "claim": "Repo konten MDN menyebut dokumentasinya mencakup lebih dari 14.000 halaman tentang HTML, CSS, JS, HTTP, Web APIs, dan lainnya.",
+        "source_url": "https://github.com/mdn/content/blob/main/files/en-us/learn_web_development/index.md?plain=1"
+      },
+      {
+        "claim": "Artikel MDN tidak perlu dibaca seluruhnya; cukup bagian yang relevan.",
+        "source_url": "https://www.codecademy.com/article/how-to-use-mozilla-network-documentation-mdn"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Learn web development - MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+      },
+      {
+        "title": "Web development tutorials - MDN Web Docs",
+        "url": "https://developer.mozilla.org/en-US/docs/MDN/Tutorials"
+      },
+      {
+        "title": "mdn/content - Learn web development index",
+        "url": "https://github.com/mdn/content/blob/main/files/en-us/learn_web_development/index.md?plain=1"
+      },
+      {
+        "title": "How to Use Mozilla Developer Network (MDN) - Codecademy",
+        "url": "https://www.codecademy.com/article/how-to-use-mozilla-network-documentation-mdn"
+      }
+    ]
+  }
+]

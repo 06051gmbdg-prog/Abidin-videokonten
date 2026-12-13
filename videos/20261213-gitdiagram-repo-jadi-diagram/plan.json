@@ -1,0 +1,158 @@
+{
+  "slug": "20261213-gitdiagram-repo-jadi-diagram",
+  "title": "GitDiagram: ubah repo GitHub jadi diagram arsitektur interaktif",
+  "topic": "Memahami repo GitHub lewat diagram",
+  "tool": "GitDiagram",
+  "sections": [
+    "HOOK",
+    "APA ITU",
+    "CARA PAKAI",
+    "FITUR",
+    "PENUTUP"
+  ],
+  "sources": [
+    {
+      "title": "GitDiagram (GitHub)",
+      "url": "https://github.com/ahmedkhaleel2004/gitdiagram"
+    }
+  ],
+  "caption": "Ganti satu kata di alamat GitHub, dan kodenya langsung tergambar jadi diagram. GitDiagram gratis, bisa ekspor PNG atau salin sumber Mermaid, dan repo privat bisa dipakai dengan GitHub token. Repo mana yang pertama mau kamu bedah? Tulis di komentar.",
+  "hashtags": [
+    "gitdiagram",
+    "github",
+    "programmer",
+    "belajarcoding",
+    "opensource"
+  ],
+  "scenes": [
+    {
+      "section": "HOOK",
+      "theme": "cream",
+      "label": "satu kata saja",
+      "narration": "Ganti satu kata di alamat GitHub, dan kodenya langsung *tergambar*. Kamu tinggal lihat peta arsitekturnya.",
+      "visual": {
+        "type": "title",
+        "big": "HUB → DIAGRAM",
+        "sub": "repo jadi peta arsitektur",
+        "chip": "GITDIAGRAM"
+      }
+    },
+    {
+      "section": "APA ITU",
+      "theme": "navy",
+      "label": "apa itu gitdiagram",
+      "narration": "Namanya *GitDiagram*. Tool gratis yang mengubah codebase GitHub jadi diagram arsitektur interaktif.",
+      "visual": {
+        "type": "kinetic",
+        "word": "DIAGRAM",
+        "sub": "gratis dan interaktif"
+      }
+    },
+    {
+      "section": "CARA PAKAI",
+      "theme": "cream",
+      "label": "ganti satu kata",
+      "narration": "Caranya gampang. Buka repositori GitHub mana pun, lalu ganti kata *hub* di alamatnya dengan kata *diagram*. Selesai.",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "title": "Alamat biasa",
+          "items": [
+            "github"
+          ]
+        },
+        "right": {
+          "title": "Alamat diagram",
+          "items": [
+            "gitdiagram"
+          ]
+        }
+      }
+    },
+    {
+      "section": "CARA PAKAI",
+      "theme": "navy",
+      "label": "tiga langkah",
+      "narration": "Jadi cuma tiga langkah. Buka repo. Ganti *hub* jadi diagram. Lalu jelajahi diagram interaktifnya.",
+      "visual": {
+        "type": "steps",
+        "items": [
+          "Buka repo GitHub",
+          "Ganti hub jadi diagram",
+          "Jelajahi diagram interaktifnya"
+        ]
+      }
+    },
+    {
+      "section": "FITUR",
+      "theme": "purple",
+      "label": "bonus fitur",
+      "narration": "Kamu juga dapat video penjelasan satu menit. Diagramnya bisa diekspor jadi *P N G*, atau disalin sebagai sumber *Mermaid*.",
+      "visual": {
+        "type": "grid",
+        "items": [
+          {
+            "name": "Diagram interaktif",
+            "sub": "arsitektur codebase",
+            "cue": "diagram"
+          },
+          {
+            "name": "Video penjelasan",
+            "sub": "durasi satu menit",
+            "cue": "video"
+          },
+          {
+            "name": "Ekspor PNG",
+            "tag": "gambar",
+            "cue": "P N G"
+          },
+          {
+            "name": "Salin Mermaid",
+            "tag": "sumber",
+            "cue": "Mermaid"
+          }
+        ]
+      }
+    },
+    {
+      "section": "FITUR",
+      "theme": "cream",
+      "label": "repo privat",
+      "narration": "Repositori privat juga bisa. Klik tombol *Private Repos* di header, lalu pakai GitHub token kamu. Simpan token itu baik-baik.",
+      "visual": {
+        "type": "steps",
+        "items": [
+          "Klik tombol Private Repos di header",
+          "Masukkan GitHub token"
+        ]
+      }
+    },
+    {
+      "section": "FITUR",
+      "theme": "navy",
+      "label": "untuk agen ai",
+      "narration": "Agen AI juga bisa memakainya, lewat server *M C P* atau versi Markdown dari diagram.",
+      "visual": {
+        "type": "flow",
+        "from": "GitDiagram",
+        "fromSub": "diagram repo",
+        "via": "Agen AI",
+        "to": [
+          "Server MCP",
+          "Versi Markdown"
+        ]
+      }
+    },
+    {
+      "section": "PENUTUP",
+      "theme": "cream",
+      "label": "ajakan penutup",
+      "narration": "Itu GitDiagram. Ganti hub jadi diagram, dan repo orang langsung jadi peta. *Follow* ABIDIN AI, lalu tulis di komentar: repo mana yang mau kamu bedah dulu?",
+      "visual": {
+        "type": "cta",
+        "sub": "Repo mana yang mau kamu bedah dulu?"
+      }
+    }
+  ],
+  "idea_id": "20261213-001"
+}
