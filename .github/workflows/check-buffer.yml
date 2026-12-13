@@ -1,0 +1,25 @@
+# Cek secret BUFFER_TOKEN dan ANTHROPIC_API_KEY: ada atau tidak, valid atau tidak, dan daftar channel Buffer (nama + id, tanpa token).
+name: check-secrets
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      BUFFER_TOKEN: ${{ secrets.BUFFER_TOKEN }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Buffer
+        run: |
+          [ -n "$BUFFER_TOKEN" ] || { echo "::error::Secret BUFFER_TOKEN BELUM ADA di repo ini (nama harus persis BUFFER_TOKEN, di Settings > Secrets and variables > Actions > Repository secrets)"; exit 1; }
+          node scripts/check-secrets.mjs buffer
+      - name: Anthropic
+        run: |
+          [ -n "$ANTHROPIC_API_KEY" ] || { echo "::error::Secret ANTHROPIC_API_KEY BELUM ADA di repo ini"; exit 1; }
+          node scripts/check-secrets.mjs anthropic
