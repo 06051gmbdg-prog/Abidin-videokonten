@@ -7,7 +7,7 @@ on:
     inputs:
       count:
         description: "Jumlah ide yang dicari"
-        default: "8"
+        default: "6"
 permissions:
   contents: write
 jobs:
@@ -22,7 +22,7 @@ jobs:
         with: { node-version: 22 }
       - run: |
           [ -n "$ANTHROPIC_API_KEY" ] || { echo "::error::Secret ANTHROPIC_API_KEY belum diisi"; exit 1; }
-          node scripts/research.mjs --count "${{ inputs.count || '8' }}"
+          node scripts/research.mjs --count "${{ inputs.count || '6' }}"
       - name: Commit backlog
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

@@ -17,7 +17,13 @@ export async function claude({ model, prompt, system, maxTokens = 4000, search =
       body: JSON.stringify(body),
     });
     const j = await r.json().catch(() => ({}));
-    if (r.ok) return j.content.filter((c) => c.type === "text").map((c) => c.text).join("\n");
+    if (r.ok) {
+      if (j.stop_reason === "max_tokens") console.warn("::warning::respons terpotong (max_tokens)");
+      // dengan web_search, teks sebelum blok pencarian terakhir hanyalah komentar; jawaban akhir ada setelahnya
+      let last = -1; j.content.forEach((c, i) => { if (c.type !== "text") last = i; });
+      const tail = j.content.slice(last + 1).filter((c) => c.type === "text").map((c) => c.text).join("\n");
+      return tail.trim() ? tail : j.content.filter((c) => c.type === "text").map((c) => c.text).join("\n");
+    }
     if ((r.status === 429 || r.status >= 500) && attempt < 3) { await new Promise((s) => setTimeout(s, 4000 * attempt)); continue; }
     throw new Error(`Anthropic API ${r.status}: ${JSON.stringify(j).slice(0, 500)}`);
   }
