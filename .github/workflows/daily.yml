@@ -1,6 +1,6 @@
 # Produksi 1 video edukasi per hari: riset ide (AI + web) -> naskah + cek fakta -> suara -> render -> jadwal Buffer.
 # Cron 00:00 UTC = 07:00 WIB. Video tayang jam config.json > buffer.postTimeWIB (default 19:00 WIB).
-# AMAN SECARA DEFAULT: tanpa variabel repo AUTOPOST_ENABLED=true, run terjadwal hanya membuat video (artifact) dan TIDAK memposting.
+# Run terjadwal MEMPOSTING otomatis. Saklar darurat: buat variable repo AUTOPOST_DISABLED=true untuk menghentikan posting (video tetap dibuat).
 # Secrets: ANTHROPIC_API_KEY, BUFFER_TOKEN.
 name: daily-video
 on:
@@ -30,7 +30,7 @@ jobs:
       BUFFER_TOKEN: ${{ secrets.BUFFER_TOKEN }}
       GH_TOKEN: ${{ github.token }}
       IDEA: ${{ inputs.idea }}
-      PUBLISH: ${{ github.event_name == 'workflow_dispatch' && inputs.publish || vars.AUTOPOST_ENABLED || 'false' }}
+      PUBLISH: ${{ github.event_name == 'workflow_dispatch' && inputs.publish || (vars.AUTOPOST_DISABLED == 'true' && 'false' || 'true') }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

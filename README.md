@@ -15,15 +15,15 @@ Settings > Secrets and variables > Actions:
 |---|---|---|
 | Secret | `ANTHROPIC_API_KEY` | API key Anthropic (naskah + riset web + cek fakta) |
 | Secret | `BUFFER_TOKEN` | Token API Buffer (untuk menjadwalkan posting) |
-| Variable | `AUTOPOST_ENABLED` | isi `true` **setelah** Anda menyetujui video uji (lihat bawah) |
+| Variable (opsional) | `AUTOPOST_DISABLED` | isi `true` untuk MENGHENTIKAN posting otomatis (saklar darurat) |
 
 ## Alur aman: uji dulu, baru otomatis
 
 1. Actions > **daily-video** > Run workflow, `publish = false`. Video jadi di **Artifacts** (video.mp4, cover.png, post.json). Tidak ada yang diposting.
 2. Tonton video. Jika sudah sesuai, jalankan lagi dengan `publish = true` untuk satu posting uji ke Buffer.
-3. Jika puas, buat variable `AUTOPOST_ENABLED = true`. Mulai saat itu cron harian (07:00 WIB) membuat dan menjadwalkan video yang tayang **19:00 WIB**.
+3. Setelah disetujui, cron harian (07:00 WIB) membuat dan menjadwalkan video yang tayang **19:00 WIB** ke Instagram m_abidin177.
 
-Tanpa `AUTOPOST_ENABLED=true`, run terjadwal hanya membuat video (tanpa posting), jadi tidak ada biaya Buffer/posting tak sengaja.
+Untuk menghentikan sementara, buat variable `AUTOPOST_DISABLED = true`; run terjadwal tetap membuat video tapi tidak memposting.
 
 ## Bagaimana ide ditemukan
 
