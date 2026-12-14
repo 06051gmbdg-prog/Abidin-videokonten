@@ -1,0 +1,4 @@
+{
+  "title": "MCP: colokan USB-C untuk AI, ini cara kerjanya",
+  "caption": "Kenapa aplikasi AI bisa terhubung ke sistem di luar dirinya? Jawabannya mirip colokan USB-C. MCP adalah satu standar, dengan tiga peran: host, client, dan server. Kamu paling penasaran bagian yang mana? Tulis di komentar.\n\nSumber:\n- Pengantar MCP (dokumentasi resmi): https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro\n- Pengantar MCP (repositori dokumentasi): https://github.com/modelcontextprotocol/docs/blob/main/introduction.mdx\n- Spesifikasi MCP: gambaran umum: https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/docs/specification/2026-07-28/index.mdx\n- Spesifikasi MCP: dasar protokol: https://modelcontextprotocol.io/specification/2026-07-28/basic\n\nDibuat dengan bantuan AI. Informasi umum untuk edukasi.\n\n#mcp #edukasiai #aiindonesia #teknologi #belajarai #abidinai"
+}

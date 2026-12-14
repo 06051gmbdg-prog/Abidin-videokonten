@@ -94,7 +94,7 @@
   },
   {
     "id": "20261213-003",
-    "status": "new",
+    "status": "used",
     "researched_at": "2026-12-13",
     "topic": "MCP: colokan USB-C untuk AI",
     "tool": "Model Context Protocol (MCP)",
@@ -142,7 +142,8 @@
         "title": "MCP Specification Overview",
         "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic"
       }
-    ]
+    ],
+    "used_slug": "20261214-mcp-colokan-usb-c-untuk-ai"
   },
   {
     "id": "20261213-004",

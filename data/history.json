@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "date": "2026-12-14",
+    "slug": "20261214-mcp-colokan-usb-c-untuk-ai",
+    "topic": "MCP sebagai standar penghubung aplikasi AI",
+    "idea_id": "20261213-003",
+    "posts": [
+      {
+        "target": "facebook-edukasi-ai",
+        "id": "6b1f97d5409ff95798ba34c4",
+        "dueAt": "2026-12-14T12:00:00.000Z"
+      }
+    ],
+    "failed": []
+  }
+]

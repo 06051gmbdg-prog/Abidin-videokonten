@@ -1,0 +1,158 @@
+{
+  "slug": "20261214-mcp-colokan-usb-c-untuk-ai",
+  "title": "MCP: colokan USB-C untuk AI, ini cara kerjanya",
+  "topic": "MCP sebagai standar penghubung aplikasi AI",
+  "tool": "MCP",
+  "sections": [
+    "HOOK",
+    "APA ITU",
+    "CARA KERJA",
+    "PENUTUP"
+  ],
+  "sources": [
+    {
+      "title": "Pengantar MCP (dokumentasi resmi)",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro"
+    },
+    {
+      "title": "Pengantar MCP (repositori dokumentasi)",
+      "url": "https://github.com/modelcontextprotocol/docs/blob/main/introduction.mdx"
+    },
+    {
+      "title": "Spesifikasi MCP: gambaran umum",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/docs/specification/2026-07-28/index.mdx"
+    },
+    {
+      "title": "Spesifikasi MCP: dasar protokol",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic"
+    }
+  ],
+  "caption": "Kenapa aplikasi AI bisa terhubung ke sistem di luar dirinya? Jawabannya mirip colokan USB-C. MCP adalah satu standar, dengan tiga peran: host, client, dan server. Kamu paling penasaran bagian yang mana? Tulis di komentar.",
+  "hashtags": [
+    "mcp",
+    "edukasiai",
+    "aiindonesia",
+    "teknologi",
+    "belajarai"
+  ],
+  "scenes": [
+    {
+      "section": "HOOK",
+      "theme": "cream",
+      "label": "colokan untuk ai",
+      "narration": "Kenapa aplikasi *AI* bisa terhubung ke sistem di luar dirinya? Jawabannya mirip colokan U S B C.",
+      "visual": {
+        "type": "title",
+        "big": "MCP",
+        "sub": "colokan USB-C untuk AI",
+        "chip": "EDUKASI AI"
+      }
+    },
+    {
+      "section": "APA ITU",
+      "theme": "navy",
+      "label": "apa itu mcp",
+      "narration": "Namanya *MCP*. Ini standar open source untuk menghubungkan aplikasi AI ke sistem eksternal. Singkatnya, satu standar yang sama.",
+      "visual": {
+        "type": "repo",
+        "url": "https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro",
+        "desc": "Standar open-source untuk menghubungkan aplikasi AI ke sistem eksternal.",
+        "tags": [
+          "open-source",
+          "MCP",
+          "standar"
+        ],
+        "name": "Pengantar MCP",
+        "meta": "dokumentasi resmi"
+      }
+    },
+    {
+      "section": "APA ITU",
+      "theme": "cream",
+      "label": "analogi usb-c",
+      "narration": "Dokumentasi resminya memakai analogi *U S B C*. Satu colokan standar, banyak perangkat bisa disambung. Begitulah cara membayangkan MCP.",
+      "visual": {
+        "type": "kinetic",
+        "word": "USB-C",
+        "sub": "analogi dari dokumentasi resmi"
+      }
+    },
+    {
+      "section": "CARA KERJA",
+      "theme": "navy",
+      "label": "host dan server",
+      "narration": "Sekarang tiga peran. *Host* adalah aplikasi AI-nya. Satu host bisa terhubung ke banyak server.",
+      "visual": {
+        "type": "flow",
+        "from": "Host",
+        "fromSub": "aplikasi AI",
+        "via": "MCP Client",
+        "to": [
+          "Server A",
+          "Server B",
+          "Server C"
+        ]
+      }
+    },
+    {
+      "section": "CARA KERJA",
+      "theme": "cream",
+      "label": "peran client",
+      "narration": "Di antara keduanya ada *client*. Satu client menjaga koneksi ke satu server. Jadi hubungannya satu banding satu.",
+      "visual": {
+        "type": "steps",
+        "items": [
+          "Host: aplikasi AI",
+          "Client: jaga koneksi 1:1",
+          "Server: tujuan koneksi"
+        ]
+      }
+    },
+    {
+      "section": "CARA KERJA",
+      "theme": "purple",
+      "label": "isi server",
+      "narration": "Lalu apa yang ditawarkan *server*? Server MCP dapat menawarkan Resources, Prompts, dan Tools.",
+      "visual": {
+        "type": "grid",
+        "items": [
+          {
+            "name": "Resources",
+            "cue": "Resources"
+          },
+          {
+            "name": "Prompts",
+            "cue": "Prompts"
+          },
+          {
+            "name": "Tools",
+            "cue": "Tools"
+          }
+        ],
+        "note": "yang bisa ditawarkan server MCP"
+      }
+    },
+    {
+      "section": "CARA KERJA",
+      "theme": "navy",
+      "label": "protokol stateless",
+      "narration": "Satu hal teknis lagi. MCP itu *stateless*. Semua informasi untuk memproses request ada di dalam request itu sendiri.",
+      "visual": {
+        "type": "kinetic",
+        "word": "STATELESS",
+        "sub": "semua info ada di dalam request"
+      }
+    },
+    {
+      "section": "PENUTUP",
+      "theme": "cream",
+      "label": "penutup",
+      "narration": "Jadi MCP itu satu standar, dengan host, client, dan server. Follow Edukasi AI untuk penjelasan berikutnya, dan tulis di komentar: kamu mau bahas tool apa?",
+      "visual": {
+        "type": "cta",
+        "sub": "Follow dan tulis topik pilihanmu di komentar"
+      }
+    }
+  ],
+  "idea_id": "20261213-003"
+}
