@@ -10,7 +10,6 @@ jobs:
     timeout-minutes: 5
     env:
       BUFFER_TOKEN: ${{ secrets.BUFFER_TOKEN }}
-      BUFFER_TOKEN_IG: ${{ secrets.BUFFER_TOKEN_IG }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
     steps:
       - uses: actions/checkout@v4
@@ -20,10 +19,6 @@ jobs:
         run: |
           [ -n "$BUFFER_TOKEN" ] || { echo "::error::Secret BUFFER_TOKEN BELUM ADA di repo ini (nama harus persis BUFFER_TOKEN, di Settings > Secrets and variables > Actions > Repository secrets)"; exit 1; }
           node scripts/check-secrets.mjs buffer
-      - name: Buffer IG (m_abidin177)
-        run: |
-          [ -n "$BUFFER_TOKEN_IG" ] || { echo "::error::Secret BUFFER_TOKEN_IG BELUM ADA (token Buffer akun pemilik Instagram m_abidin177)"; exit 1; }
-          node scripts/check-secrets.mjs buffer BUFFER_TOKEN_IG
       - name: Anthropic
         run: |
           [ -n "$ANTHROPIC_API_KEY" ] || { echo "::error::Secret ANTHROPIC_API_KEY BELUM ADA di repo ini"; exit 1; }

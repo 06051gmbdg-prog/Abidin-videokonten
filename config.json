@@ -29,12 +29,6 @@
         "service": "facebook",
         "channelId": "6b1e6098ce80d47a4999d46d",
         "tokenEnv": "BUFFER_TOKEN"
-      },
-      {
-        "name": "instagram-m_abidin177",
-        "service": "instagram",
-        "channelId": "6afccbd5ece6dfde5ffef86d",
-        "tokenEnv": "BUFFER_TOKEN_IG"
       }
     ]
   },

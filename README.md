@@ -21,7 +21,7 @@ Settings > Secrets and variables > Actions:
 
 1. Actions > **daily-video** > Run workflow, `publish = false`. Video jadi di **Artifacts** (video.mp4, cover.png, post.json). Tidak ada yang diposting.
 2. Tonton video. Jika sudah sesuai, jalankan lagi dengan `publish = true` untuk satu posting uji ke Buffer.
-3. Setelah disetujui, cron harian (07:00 WIB) membuat dan menjadwalkan video yang tayang **19:00 WIB** ke Instagram m_abidin177.
+3. Setelah disetujui, cron harian (07:00 WIB) membuat dan menjadwalkan video yang tayang **19:00 WIB** ke Facebook Edukasi AI.
 
 Untuk menghentikan sementara, buat variable `AUTOPOST_DISABLED = true`; run terjadwal tetap membuat video tapi tidak memposting.
 
@@ -67,5 +67,5 @@ Secara bawaan presenter adalah maskot "Bit" (mulutnya mengikuti kata). Untuk mem
 ## Batasan yang perlu diketahui
 
 - Cover Reels tidak bisa diatur lewat Buffer API; `cover.png` ada di Artifacts untuk diunggah manual bila mau.
-- Dua target Buffer, masing-masing dengan token sendiri (`config.json > buffer.targets`): Facebook "Edukasi AI" (secret `BUFFER_TOKEN`) dan Instagram `m_abidin177` (secret `BUFFER_TOKEN_IG`). Target tanpa secret dilewati dengan peringatan.
+- Target Buffer saat ini hanya Facebook "Edukasi AI" (secret `BUFFER_TOKEN`), diatur di `config.json > buffer.targets`. Instagram sudah dicabut.
 - Video diunggah ke branch `renders-<slug>` (repo harus publik agar Buffer bisa mengambil URL-nya); branch lebih dari 7 hari dihapus otomatis.
