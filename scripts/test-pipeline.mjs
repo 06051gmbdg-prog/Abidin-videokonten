@@ -31,6 +31,7 @@ const env = { ...process.env, ANTHROPIC_API_KEY: "test", ANTHROPIC_BASE_URL: `ht
 
 const keep = ["ideas/backlog.json", "data/history.json"].map((f) => [f, fs.readFileSync(f, "utf8")]);
 let slugDir;
+fs.writeFileSync("ideas/backlog.json", "[]\n"); // uji memakai backlog kosong sementara; isi asli dipulihkan di finally
 try {
   const out = await run("node", ["scripts/write-plan.mjs"], { env });
   console.log(out.trim());
