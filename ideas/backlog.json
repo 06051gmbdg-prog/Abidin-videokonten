@@ -296,5 +296,277 @@
         "url": "https://www.codecademy.com/article/how-to-use-mozilla-network-documentation-mdn"
       }
     ]
+  },
+  {
+    "id": "20261214-007",
+    "status": "new",
+    "researched_at": "2026-12-14",
+    "topic": "MarkItDown: ubah PDF, Word, dan PowerPoint jadi Markdown untuk AI",
+    "tool": "MarkItDown (microsoft/markitdown)",
+    "pillar": "tool-gratis",
+    "hook": "Ubah PDF dan Word jadi teks siap AI",
+    "angle": "Jelaskan bahwa file kantor/kuliah susah dibaca AI mentah-mentah. MarkItDown mengubahnya jadi Markdown rapi lewat satu perintah terminal. Tunjukkan setup pip install lalu markitdown file.pdf -o hasil.md.",
+    "why_now": "Pelajar dan pekerja pemula makin sering menempel dokumen ke chatbot atau membuat proyek RAG. Repo ini resmi dari Microsoft, aktif, dan dipakai luas untuk keperluan itu.",
+    "score": 8,
+    "facts": [
+      {
+        "claim": "MarkItDown adalah utilitas Python ringan untuk mengubah berbagai file menjadi Markdown bagi LLM dan analisis teks.",
+        "source_url": "https://github.com/microsoft/markitdown"
+      },
+      {
+        "claim": "Perintah dasar CLI: markitdown path-to-file.pdf > document.md (atau pakai -o document.md).",
+        "source_url": "https://github.com/microsoft/markitdown"
+      },
+      {
+        "claim": "Instalasi per format bisa dengan pip install 'markitdown[pdf, docx, pptx]'.",
+        "source_url": "https://github.com/microsoft/markitdown"
+      },
+      {
+        "claim": "Instalasi semua format dari PyPI memakai pip install 'markitdown[all]'.",
+        "source_url": "https://github.com/microsoft/markitdown/tree/main/packages/markitdown"
+      },
+      {
+        "claim": "README memperingatkan agar input yang tidak tepercaya tidak langsung dimasukkan ke MarkItDown, terutama di aplikasi server.",
+        "source_url": "https://github.com/microsoft/markitdown/blob/main/README.md"
+      }
+    ],
+    "sources": [
+      {
+        "title": "GitHub - microsoft/markitdown",
+        "url": "https://github.com/microsoft/markitdown"
+      },
+      {
+        "title": "markitdown/packages/markitdown (GitHub)",
+        "url": "https://github.com/microsoft/markitdown/tree/main/packages/markitdown"
+      },
+      {
+        "title": "markitdown/README.md (GitHub)",
+        "url": "https://github.com/microsoft/markitdown/blob/main/README.md"
+      }
+    ]
+  },
+  {
+    "id": "20261214-008",
+    "status": "new",
+    "researched_at": "2026-12-14",
+    "topic": "uv: pengelola Python super cepat pengganti pip + venv",
+    "tool": "uv (astral-sh/uv)",
+    "pillar": "tool-gratis",
+    "hook": "Pip lambat? Ada pengganti Python yang super cepat",
+    "angle": "Pemula sering bingung antara pip, venv, dan versi Python. uv menggabungkan semuanya. Demokan 3 perintah: install uv, uv add --script, lalu uv run.",
+    "why_now": "Dokumentasi uv terus diperbarui dan sering direkomendasikan untuk proyek Python dan AI modern. Cocok untuk pemula yang sering kena error environment.",
+    "score": 8,
+    "facts": [
+      {
+        "claim": "uv adalah pengelola paket dan proyek Python yang sangat cepat, ditulis dengan Rust.",
+        "source_url": "https://docs.astral.sh/uv/"
+      },
+      {
+        "claim": "uv dapat memasang dan mengelola versi Python.",
+        "source_url": "https://docs.astral.sh/uv/"
+      },
+      {
+        "claim": "Installer resmi di macOS/Linux: curl -LsSf https://astral.sh/uv/install.sh | sh; di Windows lewat PowerShell.",
+        "source_url": "https://docs.astral.sh/uv/"
+      },
+      {
+        "claim": "uv mengelola dependensi dan environment untuk script satu file, misalnya dengan uv add --script lalu uv run example.py.",
+        "source_url": "https://docs.astral.sh/uv/"
+      },
+      {
+        "claim": "uv menyediakan antarmuka yang kompatibel dengan pip untuk perintah pip, pip-tools, dan virtualenv yang umum.",
+        "source_url": "https://docs.astral.sh/uv/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "uv - Astral Docs",
+        "url": "https://docs.astral.sh/uv/"
+      },
+      {
+        "title": "GitHub - astral-sh/uv",
+        "url": "https://github.com/astral-sh/uv"
+      },
+      {
+        "title": "Installing and managing Python (uv docs)",
+        "url": "https://github.com/astral-sh/uv/blob/main/docs/guides/install-python.md"
+      }
+    ]
+  },
+  {
+    "id": "20261214-009",
+    "status": "new",
+    "researched_at": "2026-12-14",
+    "topic": "DNS: buku telepon internet, kenapa ketik nama bisa sampai ke situs",
+    "tool": "",
+    "pillar": "konsep-tech",
+    "hook": "Internet punya buku telepon, ini cara bacanya",
+    "angle": "Analogi: browser adalah orang yang mencari nomor telepon. Resolver adalah pustakawan, root dan TLD adalah petunjuk rak, dan authoritative nameserver adalah kamus yang memberi jawaban akhir (IP).",
+    "why_now": "Evergreen dan sering jadi sumber error saat pemula deploy website pertama (domain belum mengarah). Dasar untuk memahami phishing dan domain palsu.",
+    "score": 7,
+    "facts": [
+      {
+        "claim": "DNS (domain name system) disebut sebagai buku telepon internet yang menghubungkan browser dengan situs web.",
+        "source_url": "https://www.cloudflare.com/en-gb/learning/dns/what-is-dns/?r=1"
+      },
+      {
+        "claim": "DNS memungkinkan pengguna terhubung ke situs memakai nama domain, bukan alamat IP.",
+        "source_url": "https://www.cloudflare.com/en-gb/learning/dns/what-is-dns/?r=1"
+      },
+      {
+        "claim": "Authoritative nameserver dianalogikan sebagai kamus di rak buku yang menerjemahkan nama menjadi definisinya (IP).",
+        "source_url": "https://www.cloudflare.com/en-gb/learning/dns/what-is-dns/?r=1"
+      },
+      {
+        "claim": "Root server membalas resolver dengan alamat server TLD (misalnya .com atau .net) yang menyimpan informasi domainnya.",
+        "source_url": "https://www.cloudflare.com/en-gb/learning/dns/what-is-dns/?r=1"
+      },
+      {
+        "claim": "Setiap DNS record punya TTL (time-to-live) yang menunjukkan seberapa sering server menyegarkan record itu.",
+        "source_url": "https://www.cloudflare.com/learning/dns/dns-records/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "What is DNS? | How DNS works (Cloudflare Learning Center)",
+        "url": "https://www.cloudflare.com/en-gb/learning/dns/what-is-dns/?r=1"
+      },
+      {
+        "title": "DNS records (Cloudflare Learning Center)",
+        "url": "https://www.cloudflare.com/learning/dns/dns-records/"
+      }
+    ]
+  },
+  {
+    "id": "20261214-010",
+    "status": "new",
+    "researched_at": "2026-12-14",
+    "topic": "Aturan backup 3-2-1 untuk file tugas dan skripsi",
+    "tool": "",
+    "pillar": "keamanan-digital",
+    "hook": "Laptop rusak malam ini, file kamu masih aman?",
+    "angle": "Jelaskan aturan 3-2-1 dengan contoh mahasiswa: file di laptop, salinan di flashdisk atau hard disk, dan salinan di cloud. Ingatkan bahwa satu salinan saja belum cukup.",
+    "why_now": "Akhir semester dan musim deadline tugas akhir, saat kehilangan file paling menyakitkan. Panduan CISA ini evergreen dan berlaku juga untuk pengguna rumahan.",
+    "score": 7,
+    "facts": [
+      {
+        "claim": "CISA menyarankan aturan 3-2-1: simpan 3 salinan file penting, yaitu 1 utama dan 2 cadangan.",
+        "source_url": "https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf"
+      },
+      {
+        "claim": "Simpan file pada 2 jenis media berbeda untuk melindungi dari bahaya yang berbeda.",
+        "source_url": "https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf"
+      },
+      {
+        "claim": "Simpan 1 salinan di luar lokasi (offsite), misalnya di luar rumah atau tempat usaha.",
+        "source_url": "https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf"
+      },
+      {
+        "claim": "Menyimpan hanya satu file backup mungkin tidak cukup untuk mengamankan informasi.",
+        "source_url": "https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf"
+      },
+      {
+        "claim": "CISA menyarankan memilih solusi backup yang berjalan otomatis dan teratur; backup rutin melindungi dari serangan ransomware dan malware.",
+        "source_url": "https://www.cisa.gov/audiences/small-and-medium-businesses/secure-your-business/back-up-business-data"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Data Backup Options (CISA)",
+        "url": "https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf"
+      },
+      {
+        "title": "Back Up Business Data (CISA)",
+        "url": "https://www.cisa.gov/audiences/small-and-medium-businesses/secure-your-business/back-up-business-data"
+      }
+    ]
+  },
+  {
+    "id": "20261214-011",
+    "status": "new",
+    "researched_at": "2026-12-14",
+    "topic": "roadmap.sh: peta belajar gratis supaya tidak tersesat",
+    "tool": "roadmap.sh (nilbuild/developer-roadmap)",
+    "pillar": "karier-skill",
+    "hook": "Bingung belajar coding dari mana? Pakai peta ini",
+    "angle": "Tunjukkan cara memilih satu roadmap sesuai peran (frontend, backend, atau AI). Klik tiap node untuk materinya, lalu ubah jadi checklist mingguan, bukan mencoba semuanya sekaligus.",
+    "why_now": "Daftar roadmap di repo resminya sudah mencakup topik era AI seperti Claude Code, Codex, dan Vibe Coding. Pemula bisa memilih jalur sesuai tren tanpa terjebak tutorial acak.",
+    "score": 7,
+    "facts": [
+      {
+        "claim": "roadmap.sh berisi roadmap interaktif, panduan, dan konten edukasi untuk membantu perkembangan karier developer.",
+        "source_url": "https://github.com/nilbuild/developer-roadmap"
+      },
+      {
+        "claim": "Daftar roadmap di repo mencakup Frontend, Backend, DevOps, Full Stack, Claude Code, Codex, dan Vibe Coding.",
+        "source_url": "https://github.com/nilbuild/developer-roadmap"
+      },
+      {
+        "claim": "Roadmap kini interaktif: node-nya bisa diklik untuk membaca topik lebih lanjut.",
+        "source_url": "https://github.com/achdniel/roadmap.sh"
+      },
+      {
+        "claim": "Halaman get-started menyediakan roadmap ramah pemula: Frontend, Backend, dan Full Stack Developer.",
+        "source_url": "https://roadmap.sh/get-started"
+      },
+      {
+        "claim": "roadmap.sh menyarankan roadmap Computer Science untuk developer otodidak.",
+        "source_url": "https://roadmap.sh/get-started"
+      }
+    ],
+    "sources": [
+      {
+        "title": "GitHub - nilbuild/developer-roadmap",
+        "url": "https://github.com/nilbuild/developer-roadmap"
+      },
+      {
+        "title": "roadmap.sh - Developer Roadmaps (get started)",
+        "url": "https://roadmap.sh/get-started"
+      },
+      {
+        "title": "Community Roadmaps (roadmap.sh)",
+        "url": "https://roadmap.sh/community"
+      }
+    ]
+  },
+  {
+    "id": "20261214-012",
+    "status": "new",
+    "researched_at": "2026-12-14",
+    "topic": "Tes rekan kerja: cara menulis prompt yang jelas",
+    "tool": "",
+    "pillar": "tips-ai",
+    "hook": "Prompt kamu jelas? Tes dulu ke teman",
+    "angle": "Prompt samar menghasilkan jawaban samar. Beri template siap pakai: tugas + konteks + format output + batasan. Lalu tes dengan menyerahkan prompt ke teman yang tidak tahu konteksnya. Jika dia bingung, AI juga akan bingung.",
+    "why_now": "Panduan resmi Anthropic ini jadi acuan praktik prompt untuk model terbaru. Kebiasaan menulis prompt jelas membantu pelajar dan pekerja pemula memakai AI lebih jujur dan efektif, tanpa trik rumit.",
+    "score": 8,
+    "facts": [
+      {
+        "claim": "Claude merespons dengan baik instruksi yang jelas dan eksplisit.",
+        "source_url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+      },
+      {
+        "claim": "Menjelaskan secara spesifik output yang diinginkan dapat meningkatkan hasil.",
+        "source_url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+      },
+      {
+        "claim": "Jika ingin AI melakukan lebih dari yang diminta, minta secara eksplisit, jangan berharap model menebaknya dari prompt yang samar.",
+        "source_url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+      },
+      {
+        "claim": "Dokumentasi menganalogikan model sebagai karyawan baru yang brilian tetapi belum tahu norma dan alur kerja kita.",
+        "source_url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+      },
+      {
+        "claim": "Tes kuncinya: tunjukkan prompt ke kolega dengan konteks minimal. Jika mereka bingung, model juga akan bingung.",
+        "source_url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Prompting best practices - Claude Platform Docs",
+        "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+      }
+    ]
   }
 ]
