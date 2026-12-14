@@ -67,5 +67,5 @@ Secara bawaan presenter adalah maskot "Bit" (mulutnya mengikuti kata). Untuk mem
 ## Batasan yang perlu diketahui
 
 - Cover Reels tidak bisa diatur lewat Buffer API; `cover.png` ada di Artifacts untuk diunggah manual bila mau.
-- Channel Buffer yang aktif hanya Instagram `m_abidin177`. Tambah `youtube`/`facebook` di `config.json > buffer.channels` bila sudah terhubung di Buffer.
+- Dua target Buffer, masing-masing dengan token sendiri (`config.json > buffer.targets`): Facebook "Edukasi AI" (secret `BUFFER_TOKEN`) dan Instagram `m_abidin177` (secret `BUFFER_TOKEN_IG`). Target tanpa secret dilewati dengan peringatan.
 - Video diunggah ke branch `renders-<slug>` (repo harus publik agar Buffer bisa mengambil URL-nya); branch lebih dari 7 hari dihapus otomatis.

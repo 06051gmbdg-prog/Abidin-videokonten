@@ -41,6 +41,7 @@ jobs:
     env:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       BUFFER_TOKEN: ${{ secrets.BUFFER_TOKEN }}
+      BUFFER_TOKEN_IG: ${{ secrets.BUFFER_TOKEN_IG }}
       GH_TOKEN: ${{ github.token }}
       IDEA: ${{ inputs.idea }}
       PUBLISH: ${{ github.event_name == 'workflow_dispatch' && inputs.publish || (vars.AUTOPOST_DISABLED == 'true' && 'false' || 'true') }}
@@ -54,7 +55,7 @@ jobs:
         run: |
           miss=""
           [ -n "$ANTHROPIC_API_KEY" ] || miss="$miss ANTHROPIC_API_KEY"
-          if [ "$PUBLISH" = true ]; then [ -n "$BUFFER_TOKEN" ] || miss="$miss BUFFER_TOKEN"; fi
+          if [ "$PUBLISH" = true ]; then [ -n "$BUFFER_TOKEN" ] || miss="$miss BUFFER_TOKEN"; [ -n "$BUFFER_TOKEN_IG" ] || echo "::warning::BUFFER_TOKEN_IG belum diisi: Instagram m_abidin177 akan dilewati"; fi
           if [ -n "$miss" ]; then echo "::error::Secret belum diisi:$miss (Settings > Secrets and variables > Actions)"; exit 1; fi
           echo "Mode publikasi: $PUBLISH"
       - name: Install ffmpeg, TTS, Chromium
@@ -82,8 +83,8 @@ jobs:
             out/${{ steps.make.outputs.slug }}/video.mp4
             out/${{ steps.make.outputs.slug }}/cover.png
             videos/${{ steps.make.outputs.slug }}/post.json
-      - name: Commit naskah, backlog, riwayat (hanya bila sukses, supaya ide gagal bisa dicoba lagi)
-        if: success()
+      - name: Commit naskah, backlog, riwayat (hanya bila video sudah jadi)
+        if: always() && steps.make.outputs.slug != ''
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add ideas data videos

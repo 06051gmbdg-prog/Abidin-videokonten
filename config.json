@@ -6,13 +6,37 @@
     "persona": "kamu",
     "disclosure": "Dibuat dengan bantuan AI. Informasi umum untuk edukasi."
   },
-  "voice": { "edge": "id-ID-ArdiNeural", "rate": "+6%" },
-  "video": { "width": 1080, "height": 1920, "fps": 30, "maxSeconds": 75, "targetWords": [135, 185] },
+  "voice": {
+    "edge": "id-ID-ArdiNeural",
+    "rate": "+6%"
+  },
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "maxSeconds": 75,
+    "targetWords": [
+      135,
+      185
+    ]
+  },
   "model": "claude-sonnet-5-5",
   "buffer": {
-    "organizationId": "6aa230e9587825eda2cf9c75",
-    "channels": { "instagram": "6afccbd5ece6dfde5ffef86d" },
-    "postTimeWIB": "19:00"
+    "postTimeWIB": "19:00",
+    "targets": [
+      {
+        "name": "facebook-edukasi-ai",
+        "service": "facebook",
+        "channelId": "6b1e6098ce80d47a4999d46d",
+        "tokenEnv": "BUFFER_TOKEN"
+      },
+      {
+        "name": "instagram-m_abidin177",
+        "service": "instagram",
+        "channelId": "6afccbd5ece6dfde5ffef86d",
+        "tokenEnv": "BUFFER_TOKEN_IG"
+      }
+    ]
   },
   "repo": "06051gmbdg-prog/Abidin-videokonten"
 }

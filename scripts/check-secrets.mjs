@@ -2,9 +2,10 @@
 // Cek koneksi token tanpa mencetak token. Usage: node scripts/check-secrets.mjs buffer|anthropic
 import { readJson } from "./lib/claude.mjs";
 const which = process.argv[2];
+const ENV = process.argv[3] || "BUFFER_TOKEN";
 if (which === "buffer") {
   const call = async (query) => {
-    const r = await fetch("https://api.buffer.com", { method: "POST", headers: { "Content-Type": "application/json", Authorization: `Bearer ${process.env.BUFFER_TOKEN}` }, body: JSON.stringify({ query }) });
+    const r = await fetch("https://api.buffer.com", { method: "POST", headers: { "Content-Type": "application/json", Authorization: `Bearer ${process.env[ENV]}` }, body: JSON.stringify({ query }) });
     const j = await r.json().catch(() => ({}));
     return { status: r.status, ok: r.ok && !j.errors, j };
   };

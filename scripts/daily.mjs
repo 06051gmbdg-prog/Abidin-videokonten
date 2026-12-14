@@ -51,8 +51,9 @@ if (flag("no-publish")) { console.log("--no-publish: selesai tanpa jadwal."); pr
 const post = readJson(path.join(path.dirname(planPath), "post.json"));
 const url = pushRender(cfg, slug, mp4, path.join(outDir, "cover.png"));
 await waitUrl(url);
-const posts = await scheduleBuffer(cfg, post, url);
+const { done, failed } = await scheduleBuffer(cfg, post, url);
 const hist = readJson("data/history.json", []);
-hist.push({ date: today(), slug, topic: plan.topic, idea_id: plan.idea_id, posts });
+hist.push({ date: today(), slug, topic: plan.topic, idea_id: plan.idea_id, posts: done, failed });
 writeJson("data/history.json", hist);
-console.log(`selesai: ${slug} terjadwal.`);
+if (failed.length) { console.error(`${slug}: ${done.length} target berhasil, ${failed.length} gagal: ${failed.map((f) => f.target).join(", ")}`); process.exit(done.length ? 2 : 1); }
+console.log(`selesai: ${slug} terjadwal ke ${done.map((x) => x.target).join(", ")}.`);

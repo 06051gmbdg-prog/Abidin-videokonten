@@ -6,9 +6,9 @@ import { execFileSync } from "node:child_process";
 
 const API = "https://api.buffer.com";
 
-async function gql(query, variables) {
-  const token = process.env.BUFFER_TOKEN;
-  if (!token) throw new Error("BUFFER_TOKEN belum diisi (Settings > Secrets and variables > Actions)");
+async function gql(query, variables, tokenEnv = "BUFFER_TOKEN") {
+  const token = process.env[tokenEnv];
+  if (!token) throw new Error(`${tokenEnv} belum diisi (Settings > Secrets and variables > Actions)`);
   const r = await fetch(API, { method: "POST", headers: { "Content-Type": "application/json", Authorization: `Bearer ${token}` }, body: JSON.stringify({ query, variables }) });
   const j = await r.json().catch(() => ({}));
   if (!r.ok || j.errors) throw new Error(`Buffer API ${r.status}: ${JSON.stringify(j.errors || j).slice(0, 600)}`);
@@ -52,19 +52,23 @@ const dueAt = (hhmm) => {
 
 const M = `mutation($input: CreatePostInput!){ createPost(input:$input){ ... on PostActionSuccess { post { id status dueAt channelId } } ... on MutationError { message } } }`;
 
+// Menjadwalkan ke semua target (tiap target boleh memakai token Buffer/akun berbeda). Tidak melempar error per target:
+// mengembalikan {done, failed} supaya target yang berhasil tetap tercatat.
 export async function scheduleBuffer(cfg, post, videoUrl, { dry = false } = {}) {
-  const out = [];
-  for (const [name, channelId] of Object.entries(cfg.buffer.channels)) {
-    if (!channelId) continue;
-    const metadata = name === "instagram" ? { instagram: { type: "reel", shouldShareToFeed: true, isAiGenerated: true } }
-      : name === "youtube" ? { youtube: { title: post.title, categoryId: "27", madeForKids: false, isAiGenerated: true } }
-      : name === "facebook" ? { facebook: { type: "reel" } } : {};
-    const input = { channelId, text: post.caption, schedulingType: "automatic", mode: "customScheduled", dueAt: dueAt(cfg.buffer.postTimeWIB), assets: [{ video: { url: videoUrl } }], metadata };
-    if (dry) { console.log(`[dry] ${name}`, JSON.stringify(input).slice(0, 300)); continue; }
-    const r = (await gql(M, { input })).createPost;
-    if (!r.post) throw new Error(`${name}: ${r.message}`);
-    console.log(`${name} terjadwal ${r.post.dueAt} (${r.post.id})`);
-    out.push({ channel: name, id: r.post.id, dueAt: r.post.dueAt });
+  const done = [], failed = [];
+  for (const t of cfg.buffer.targets) {
+    const metadata = t.service === "instagram" ? { instagram: { type: "reel", shouldShareToFeed: true, isAiGenerated: true } }
+      : t.service === "youtube" ? { youtube: { title: post.title, categoryId: "27", madeForKids: false, isAiGenerated: true } }
+      : t.service === "facebook" ? { facebook: { type: "reel" } } : {};
+    const input = { channelId: t.channelId, text: post.caption, schedulingType: "automatic", mode: "customScheduled", dueAt: dueAt(cfg.buffer.postTimeWIB), assets: [{ video: { url: videoUrl } }], metadata };
+    if (dry) { console.log(`[dry] ${t.name}`, JSON.stringify(input).slice(0, 300)); continue; }
+    try {
+      if (!process.env[t.tokenEnv]) throw new Error(`secret ${t.tokenEnv} belum diisi`);
+      const r = (await gql(M, { input }, t.tokenEnv)).createPost;
+      if (!r.post) throw new Error(r.message || "createPost gagal");
+      console.log(`${t.name} terjadwal ${r.post.dueAt} (${r.post.id})`);
+      done.push({ target: t.name, id: r.post.id, dueAt: r.post.dueAt });
+    } catch (e) { console.error(`::error::${t.name}: ${e.message}`); failed.push({ target: t.name, error: e.message }); }
   }
-  return out;
+  return { done, failed };
 }
