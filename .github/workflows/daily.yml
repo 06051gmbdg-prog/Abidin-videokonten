@@ -1,11 +1,12 @@
 # Produksi 1 video edukasi per hari: riset ide (AI + web) -> naskah + cek fakta -> suara -> render -> jadwal Buffer.
-# Cron 00:00 UTC = 07:00 WIB. Video tayang jam config.json > buffer.postTimeWIB (default 19:00 WIB).
+# Cron utama 05:23 WIB + cadangan 10:47 WIB (jam 00:00 UTC dihindari karena sering dilewati GitHub). Video tayang jam config.json > buffer.postTimeWIB (default 19:00 WIB).
 # Run terjadwal MEMPOSTING otomatis. Saklar darurat: buat variable repo AUTOPOST_DISABLED=true untuk menghentikan posting (video tetap dibuat).
 # Secrets: ANTHROPIC_API_KEY, BUFFER_TOKEN.
 name: daily-video
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "23 22 * * *"   # 05:23 WIB (menit sepi; jam 00:00 UTC sering dilewati GitHub)
+    - cron: "47 3 * * *"    # 10:47 WIB: cadangan, otomatis dilewati bila video hari ini sudah ada
   workflow_dispatch:
     inputs:
       publish:
@@ -22,7 +23,19 @@ concurrency:
   group: daily-video
   cancel-in-progress: false
 jobs:
+  guard:
+    runs-on: ubuntu-latest
+    outputs:
+      skip: ${{ steps.g.outputs.skip }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: g
+        run: |
+          d=$(TZ=Asia/Jakarta date +%Y%m%d)
+          if [ "${{ github.event_name }}" = schedule ] && ls videos 2>/dev/null | grep -q "^$d-"; then echo "Video $d sudah ada, dilewati"; echo skip=true >> "$GITHUB_OUTPUT"; else echo skip=false >> "$GITHUB_OUTPUT"; fi
   produce:
+    needs: guard
+    if: needs.guard.outputs.skip != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
