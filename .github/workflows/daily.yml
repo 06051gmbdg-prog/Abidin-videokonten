@@ -6,7 +6,10 @@ name: daily-video
 on:
   schedule:
     - cron: "23 22 * * *"   # 05:23 WIB (menit sepi; jam 00:00 UTC sering dilewati GitHub)
-    - cron: "47 3 * * *"    # 10:47 WIB: cadangan, otomatis dilewati bila video hari ini sudah ada
+    - cron: "47 3 * * *"    # 10:47 WIB: cadangan
+    - cron: "17 6 * * *"    # 13:17 WIB: cadangan
+    - cron: "37 8 * * *"    # 15:37 WIB: cadangan terakhir sebelum jam tayang 19:00 WIB
+    # Semua cadangan otomatis dilewati (job guard) bila video hari itu sudah dibuat. GitHub sering menunda/melewatkan cron, jadi dipasang beberapa.
   workflow_dispatch:
     inputs:
       publish:
