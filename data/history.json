@@ -12,5 +12,19 @@
       }
     ],
     "failed": []
+  },
+  {
+    "date": "2026-12-15",
+    "slug": "20261215-passkey-vs-password-sms",
+    "topic": "Passkey vs password + SMS",
+    "idea_id": "20261213-005",
+    "posts": [
+      {
+        "target": "facebook-edukasi-ai",
+        "id": "6b21663f063e298edf19ecb1",
+        "dueAt": "2026-12-15T16:24:34.601Z"
+      }
+    ],
+    "failed": []
   }
 ]

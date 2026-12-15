@@ -195,7 +195,7 @@
   },
   {
     "id": "20261213-005",
-    "status": "new",
+    "status": "used",
     "researched_at": "2026-12-13",
     "topic": "Passkey vs password + SMS: mana yang tahan phishing?",
     "tool": "Passkeys (FIDO/WebAuthn)",
@@ -243,7 +243,8 @@
         "title": "Passkeys and phishing-resistant MFA from scratch (DEV Community)",
         "url": "https://dev.to/rokkhe/passkeys-and-phishing-resistant-mfa-from-scratch-what-they-are-and-how-a-small-team-rolls-them-out-2dba"
       }
-    ]
+    ],
+    "used_slug": "20261215-passkey-vs-password-sms"
   },
   {
     "id": "20261213-006",

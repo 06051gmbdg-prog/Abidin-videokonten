@@ -1,0 +1,181 @@
+{
+  "slug": "20261215-passkey-vs-password-sms",
+  "title": "Passkey vs password dan kode SMS: mana yang tahan phishing?",
+  "topic": "Passkey vs password + SMS",
+  "tool": "Passkeys",
+  "sections": [
+    "HOOK",
+    "APA ITU",
+    "CARA KERJA",
+    "PENUTUP"
+  ],
+  "sources": [
+    {
+      "title": "FIDO Alliance: CISA Secure by Demand Guide, phishing-resistant authentication & passkeys by default",
+      "url": "https://fidoalliance.org/cisa-secure-by-demand-guide-phishing-resistant-authentication-passkeys-by-default/"
+    },
+    {
+      "title": "Corbado: CISA, Passkeys & Authentication",
+      "url": "https://www.corbado.com/blog/cisa-passkeys-authentication"
+    },
+    {
+      "title": "QuantaKrypto: CISA Phishing-Resistant MFA and Secure Our World",
+      "url": "https://quantakrypto.com/knowledge/cisa-phishing-resistant-mfa-and-secure-our-world"
+    },
+    {
+      "title": "DEV: Passkeys and Phishing-Resistant MFA from Scratch",
+      "url": "https://dev.to/rokkhe/passkeys-and-phishing-resistant-mfa-from-scratch-what-they-are-and-how-a-small-team-rolls-them-out-2dba"
+    }
+  ],
+  "caption": "Kode OTP SMS-mu ternyata masih bisa dicuri phishing. Passkey tahan phishing karena browser menolak memakainya di situs yang tidak sah. Aktifkan di akun pentingmu kalau layanannya sudah mendukung. Akun mana yang mau kamu amankan duluan? Tulis di komentar.",
+  "hashtags": [
+    "passkey",
+    "keamananakun",
+    "phishing",
+    "edukasiai",
+    "tipsdigital"
+  ],
+  "scenes": [
+    {
+      "section": "HOOK",
+      "theme": "cream",
+      "label": "otp sms",
+      "narration": "Kode OTP SMS-mu ternyata masih *bisa dicuri* phishing. Di video ini kamu tahu gantinya yang lebih aman.",
+      "visual": {
+        "type": "kinetic",
+        "word": "BISA DICURI",
+        "sub": "kode OTP SMS vs phishing"
+      }
+    },
+    {
+      "section": "APA ITU",
+      "theme": "navy",
+      "label": "apa itu passkey",
+      "narration": "Namanya *passkey*. Ini login berbasis standar FIDO dua dan Web Authn. Tujuannya satu: tahan phishing.",
+      "visual": {
+        "type": "title",
+        "big": "PASSKEY",
+        "sub": "FIDO2 / WebAuthn",
+        "chip": "TAHAN PHISHING"
+      }
+    },
+    {
+      "section": "APA ITU",
+      "theme": "cream",
+      "label": "kenapa sms rawan",
+      "narration": "Kode SMS itu harus kamu *ketik* sendiri. Menurut NIST, autentikator yang minta input kode manual tidak dianggap tahan phishing. SMS pun masuk daftar yang tidak tahan.",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "title": "Kode SMS",
+          "items": [
+            "Kode diketik manual",
+            "Tidak tahan phishing"
+          ]
+        },
+        "right": {
+          "title": "Passkey",
+          "items": [
+            "Standar FIDO2/WebAuthn",
+            "Tahan phishing"
+          ]
+        }
+      }
+    },
+    {
+      "section": "CARA KERJA",
+      "theme": "navy",
+      "label": "browser jadi penjaga",
+      "narration": "Nah, ini bedanya. Browser *menolak* memakai passkey di situs yang tidak sah. Jadi di situs palsu, passkey-mu tidak bisa dipakai.",
+      "visual": {
+        "type": "flow",
+        "from": "Kamu",
+        "fromSub": "login pakai passkey",
+        "via": "Browser",
+        "to": [
+          "Situs asli: boleh",
+          "Situs palsu: ditolak"
+        ]
+      }
+    },
+    {
+      "section": "CARA KERJA",
+      "theme": "cream",
+      "label": "tiga cara login",
+      "narration": "Jadi urutannya begini. *Password* kamu ketik sendiri. *Kode SMS* tidak tahan phishing. *Passkey* tahan phishing.",
+      "visual": {
+        "type": "grid",
+        "items": [
+          {
+            "name": "Password",
+            "sub": "Diketik manual",
+            "tag": "diketik",
+            "cue": "Password"
+          },
+          {
+            "name": "Kode SMS",
+            "sub": "Tidak tahan phishing",
+            "tag": "rawan",
+            "cue": "Kode SMS"
+          },
+          {
+            "name": "Passkey",
+            "sub": "Tahan phishing",
+            "tag": "tahan",
+            "cue": "Passkey"
+          }
+        ]
+      }
+    },
+    {
+      "section": "CARA KERJA",
+      "theme": "navy",
+      "label": "panduan cisa fbi",
+      "narration": "Ini bukan sekadar tren. CISA dan FBI merilis panduan Secure by Demand yang menekankan autentikasi *tahan phishing* dan passkey secara default.",
+      "visual": {
+        "type": "repo",
+        "url": "fidoalliance.org/cisa-secure-by-demand-guide-phishing-resistant-authentication-passkeys-by-default",
+        "name": "Secure by Demand Guide",
+        "desc": "CISA dan FBI menekankan autentikasi tahan-phishing dan passkey secara default.",
+        "tags": [
+          "CISA",
+          "FBI",
+          "Passkey"
+        ],
+        "meta": "FIDO Alliance"
+      }
+    },
+    {
+      "section": "CARA KERJA",
+      "theme": "purple",
+      "label": "level jaminan nist",
+      "narration": "NIST juga menegaskan: passkey yang *tersinkron* memenuhi level jaminan A A L dua. Passkey yang terikat perangkat memenuhi A A L tiga.",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "title": "Synced passkey",
+          "items": [
+            "Memenuhi AAL2"
+          ]
+        },
+        "right": {
+          "title": "Device-bound",
+          "items": [
+            "Memenuhi AAL3"
+          ]
+        }
+      }
+    },
+    {
+      "section": "PENUTUP",
+      "theme": "cream",
+      "label": "aktifkan sekarang",
+      "narration": "Jadi aktifkan *passkey* di akun pentingmu, kalau layanannya sudah mendukung. Follow, lalu tulis di komentar: akun mana dulu yang kamu amankan?",
+      "visual": {
+        "type": "cta",
+        "sub": "Akun mana yang kamu amankan duluan?"
+      }
+    }
+  ],
+  "idea_id": "20261213-005"
+}
