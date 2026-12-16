@@ -1,0 +1,4 @@
+{
+  "title": "Kenapa AI lupa di chat yang kepanjangan",
+  "caption": "AI-mu mendadak pikun di tengah chat? Penyebabnya sering kali context window yang terbatas, bukan salah prompt. Mulai chat baru per topik, ringkas dulu, dan taruh info penting di awal atau akhir. Kamu pernah kena AI lupa di chat yang panjang? Ceritakan di komentar.\n\nSumber:\n- Snowflake: Context Window pada Large Language Model: https://www.snowflake.com/en/artificial-intelligence/natural-language-processing/large-language-models/context-window/\n- arXiv 2605.16538: https://arxiv.org/pdf/2605.16538\n\nDibuat dengan bantuan AI. Informasi umum untuk edukasi.\n\n#edukasiai #contextwindow #tipsai #aiindonesia #belajarai #abidinai"
+}

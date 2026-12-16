@@ -148,7 +148,7 @@
   },
   {
     "id": "20261213-004",
-    "status": "new",
+    "status": "used",
     "researched_at": "2026-12-13",
     "topic": "Kenapa AI 'lupa' di chat yang kepanjangan",
     "tool": "",
@@ -192,7 +192,8 @@
         "title": "What Is a Context Window in an LLM? (VDF)",
         "url": "https://vdf.ai/resources/context-window/"
       }
-    ]
+    ],
+    "used_slug": "20261217-kenapa-ai-lupa-di-chat-panjang"
   },
   {
     "id": "20261213-005",

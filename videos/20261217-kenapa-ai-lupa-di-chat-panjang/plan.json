@@ -1,0 +1,156 @@
+{
+  "slug": "20261217-kenapa-ai-lupa-di-chat-panjang",
+  "title": "Kenapa AI lupa di chat yang kepanjangan",
+  "topic": "Context window dan kebiasaan chat dengan AI",
+  "tool": "Context Window",
+  "sections": [
+    "MASALAH",
+    "APA ITU",
+    "CARA KERJA",
+    "KEBIASAAN"
+  ],
+  "sources": [
+    {
+      "title": "Snowflake: Context Window pada Large Language Model",
+      "url": "https://www.snowflake.com/en/artificial-intelligence/natural-language-processing/large-language-models/context-window/"
+    },
+    {
+      "title": "arXiv 2605.16538",
+      "url": "https://arxiv.org/pdf/2605.16538"
+    }
+  ],
+  "caption": "AI-mu mendadak pikun di tengah chat? Penyebabnya sering kali context window yang terbatas, bukan salah prompt. Mulai chat baru per topik, ringkas dulu, dan taruh info penting di awal atau akhir. Kamu pernah kena AI lupa di chat yang panjang? Ceritakan di komentar.",
+  "hashtags": [
+    "edukasiai",
+    "contextwindow",
+    "tipsai",
+    "aiindonesia",
+    "belajarai"
+  ],
+  "scenes": [
+    {
+      "section": "MASALAH",
+      "theme": "cream",
+      "label": "ai mendadak lupa",
+      "narration": "AI-mu mendadak *pikun*? Ini penyebabnya, bukan salah prompt.",
+      "visual": {
+        "type": "title",
+        "big": "AI MENDADAK PIKUN",
+        "sub": "bukan salah prompt",
+        "chip": "CONTEXT WINDOW"
+      }
+    },
+    {
+      "section": "APA ITU",
+      "theme": "navy",
+      "label": "context window",
+      "narration": "Namanya *context window*. Bayangkan sebuah meja kerja yang ukurannya terbatas. Yang muat di meja, itulah yang bisa dipakai AI.",
+      "visual": {
+        "type": "kinetic",
+        "word": "MEJA KERJA",
+        "sub": "ukurannya terbatas"
+      }
+    },
+    {
+      "section": "APA ITU",
+      "theme": "cream",
+      "label": "isi meja kerja",
+      "narration": "Isinya instruksimu, riwayat percakapan, dan dokumen. Ini bukan memori permanen. Selesai satu panggilan, context tidak disimpan untuk request berikutnya.",
+      "visual": {
+        "type": "grid",
+        "items": [
+          {
+            "name": "Instruksi",
+            "sub": "perintahmu",
+            "cue": "instruksimu"
+          },
+          {
+            "name": "Riwayat chat",
+            "sub": "percakapan sebelumnya",
+            "cue": "riwayat"
+          },
+          {
+            "name": "Dokumen",
+            "sub": "file yang kamu kirim",
+            "cue": "dokumen"
+          }
+        ],
+        "note": "Bukan memori permanen"
+      }
+    },
+    {
+      "section": "CARA KERJA",
+      "theme": "navy",
+      "label": "satuan token",
+      "narration": "Ukuran meja itu dihitung dalam *token*. Satu token kira-kira empat karakter teks bahasa Inggris. Makin panjang chat, makin banyak token yang menumpuk.",
+      "visual": {
+        "type": "stat",
+        "value": "4",
+        "label": "karakter per token",
+        "sub": "kira-kira, untuk teks bahasa Inggris"
+      }
+    },
+    {
+      "section": "CARA KERJA",
+      "theme": "cream",
+      "label": "saat meja penuh",
+      "narration": "Kalau token melebihi batas, bagian *awal* input bisa terpotong atau diabaikan. Bisa jadi itu sebabnya instruksi pertamamu terasa hilang.",
+      "visual": {
+        "type": "flow",
+        "from": "Chat makin panjang",
+        "fromSub": "token terus bertambah",
+        "via": "Melebihi context window",
+        "to": [
+          "Bagian awal terpotong",
+          "Atau diabaikan"
+        ]
+      }
+    },
+    {
+      "section": "CARA KERJA",
+      "theme": "purple",
+      "label": "muat belum tentu aman",
+      "narration": "Dan meski teksnya secara teknis masih muat, performa model bisa *menurun* saat inputnya makin panjang.",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "title": "Secara teknis",
+          "items": [
+            "Masih muat di jendela"
+          ]
+        },
+        "right": {
+          "title": "Input makin panjang",
+          "items": [
+            "Performa bisa menurun"
+          ]
+        }
+      }
+    },
+    {
+      "section": "KEBIASAAN",
+      "theme": "cream",
+      "label": "tiga kebiasaan",
+      "narration": "Jadi biasakan tiga hal. Mulai chat baru untuk setiap *topik*. Minta ringkasan dulu, lalu bawa ke chat baru. Taruh info penting di awal chat baru, atau ulangi di akhir pesanmu.",
+      "visual": {
+        "type": "steps",
+        "items": [
+          "Chat baru untuk tiap topik",
+          "Ringkas dulu sebelum lanjut",
+          "Info penting di awal atau akhir"
+        ]
+      }
+    },
+    {
+      "section": "KEBIASAAN",
+      "theme": "navy",
+      "label": "penutup",
+      "narration": "Jadi AI-mu bukan benar-benar pikun, mejanya saja yang penuh. Follow untuk tips AI berikutnya, dan tulis di komentar: chat terpanjangmu sampai berapa topik?",
+      "visual": {
+        "type": "cta",
+        "sub": "Chat terpanjangmu sampai berapa topik?"
+      }
+    }
+  ],
+  "idea_id": "20261213-004"
+}

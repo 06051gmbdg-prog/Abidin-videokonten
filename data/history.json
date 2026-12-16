@@ -40,5 +40,19 @@
       }
     ],
     "failed": []
+  },
+  {
+    "date": "2026-12-17",
+    "slug": "20261217-kenapa-ai-lupa-di-chat-panjang",
+    "topic": "Context window dan kebiasaan chat dengan AI",
+    "idea_id": "20261213-004",
+    "posts": [
+      {
+        "target": "facebook-edukasi-ai",
+        "id": "6b22c767fc129efdca53b8c4",
+        "dueAt": "2026-12-17T12:00:00.000Z"
+      }
+    ],
+    "failed": []
   }
 ]
