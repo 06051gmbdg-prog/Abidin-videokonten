@@ -1,0 +1,170 @@
+{
+  "slug": "20261216-age-enkripsi-file-3-perintah",
+  "title": "Enkripsi file lewat terminal dalam 3 perintah dengan age",
+  "topic": "Enkripsi file sederhana dengan age",
+  "tool": "age",
+  "sections": [
+    "APA ITU",
+    "FITUR",
+    "SETUP",
+    "DEMO",
+    "PENUTUP"
+  ],
+  "sources": [
+    {
+      "title": "age README (FiloSottile/age)",
+      "url": "https://github.com/FiloSottile/age/blob/main/README.md"
+    },
+    {
+      "title": "FiloSottile/age di GitHub",
+      "url": "https://github.com/FiloSottile/age"
+    }
+  ],
+  "caption": "Enkripsi file rahasiamu tanpa konfigurasi ribet, cukup 3 perintah. age sengaja dibuat minim opsi: buat kunci, enkripsi, lalu dekripsi. Ada juga mode passphrase kalau kamu tidak mau repot dengan file kunci. File apa yang ingin kamu amankan? Tulis di komentar.",
+  "hashtags": [
+    "age",
+    "enkripsi",
+    "terminal",
+    "keamanan",
+    "edukasiai"
+  ],
+  "scenes": [
+    {
+      "section": "APA ITU",
+      "theme": "cream",
+      "label": "enkripsi file",
+      "narration": "Mau *enkripsi* file rahasiamu tanpa konfigurasi ribet? Cukup tiga perintah di terminal.",
+      "visual": {
+        "type": "title",
+        "big": "3 PERINTAH",
+        "sub": "enkripsi file pakai age",
+        "chip": "TERMINAL"
+      }
+    },
+    {
+      "section": "APA ITU",
+      "theme": "navy",
+      "label": "apa itu age",
+      "narration": "Namanya age. Tool enkripsi file yang *sederhana*, modern, dan aman. Sekaligus format dan library Go.",
+      "visual": {
+        "type": "repo",
+        "url": "github.com/FiloSottile/age",
+        "name": "FiloSottile/age",
+        "desc": "Tool enkripsi file yang sederhana, modern, dan aman, sekaligus format dan library Go.",
+        "tags": [
+          "Go",
+          "enkripsi",
+          "post-quantum"
+        ]
+      }
+    },
+    {
+      "section": "FITUR",
+      "theme": "cream",
+      "label": "fitur utama",
+      "narration": "Fiturnya sengaja minim. Ada *kunci eksplisit*, keamanan post quantum, tanpa opsi konfigurasi, dan komposisi ala UNIX.",
+      "visual": {
+        "type": "grid",
+        "items": [
+          {
+            "name": "Kunci eksplisit",
+            "cue": "eksplisit"
+          },
+          {
+            "name": "Post-quantum",
+            "sub": "keamanan",
+            "cue": "quantum"
+          },
+          {
+            "name": "Tanpa konfigurasi",
+            "sub": "tanpa opsi",
+            "cue": "konfigurasi"
+          },
+          {
+            "name": "Gaya UNIX",
+            "sub": "komposisi",
+            "cue": "UNIX"
+          }
+        ]
+      }
+    },
+    {
+      "section": "SETUP",
+      "theme": "navy",
+      "label": "instal di windows",
+      "narration": "Di Windows, pasangnya lewat winget. Cukup *satu baris*, lalu kamu siap pakai.",
+      "visual": {
+        "type": "terminal",
+        "title": "Windows",
+        "lines": [
+          {
+            "text": "winget install --id FiloSottile.age"
+          }
+        ]
+      }
+    },
+    {
+      "section": "DEMO",
+      "theme": "cream",
+      "label": "analogi gembok",
+      "narration": "Bayangkan gembok dan kunci. Perintah pertama, age keygen, membuat *pasangannya*. Public key jadi gemboknya, file key titik txt jadi kuncinya.",
+      "visual": {
+        "type": "flow",
+        "from": "age-keygen",
+        "fromSub": "-o key.txt",
+        "via": "membuat pasangan",
+        "to": [
+          "Public key = gembok",
+          "key.txt = kunci"
+        ]
+      }
+    },
+    {
+      "section": "DEMO",
+      "theme": "navy",
+      "label": "tiga perintah",
+      "narration": "Kedua, kunci filenya pakai age dengan opsi r dan public key tadi. Ketiga, buka lagi dengan age decrypt dan file kuncimu. Selesai, *tiga perintah*.",
+      "visual": {
+        "type": "terminal",
+        "title": "3 perintah",
+        "lines": [
+          {
+            "text": "age-keygen -o key.txt"
+          },
+          {
+            "text": "age -r <public key>"
+          },
+          {
+            "text": "age --decrypt -i key.txt"
+          }
+        ],
+        "note": "buat kunci, enkripsi, dekripsi"
+      }
+    },
+    {
+      "section": "DEMO",
+      "theme": "purple",
+      "label": "mode passphrase",
+      "narration": "Kalau tidak mau repot kunci, ada *mode passphrase*. Enkripsi pakai age p, dekripsi pakai age d.",
+      "visual": {
+        "type": "steps",
+        "items": [
+          "Enkripsi: age -p secrets.txt",
+          "Hasil: secrets.txt.age",
+          "Dekripsi: age -d"
+        ]
+      }
+    },
+    {
+      "section": "PENUTUP",
+      "theme": "cream",
+      "label": "coba sekarang",
+      "narration": "Simpel, kan? Coba di terminalmu. *Follow* untuk tips AI dan tools lainnya, dan tulis di komentar: file apa yang mau kamu amankan?",
+      "visual": {
+        "type": "cta",
+        "sub": "File apa yang mau kamu amankan?"
+      }
+    }
+  ],
+  "idea_id": "20261213-002"
+}

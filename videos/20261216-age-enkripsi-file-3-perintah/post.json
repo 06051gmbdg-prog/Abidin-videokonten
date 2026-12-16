@@ -1,0 +1,4 @@
+{
+  "title": "Enkripsi file lewat terminal dalam 3 perintah dengan age",
+  "caption": "Enkripsi file rahasiamu tanpa konfigurasi ribet, cukup 3 perintah. age sengaja dibuat minim opsi: buat kunci, enkripsi, lalu dekripsi. Ada juga mode passphrase kalau kamu tidak mau repot dengan file kunci. File apa yang ingin kamu amankan? Tulis di komentar.\n\nSumber:\n- age README (FiloSottile/age): https://github.com/FiloSottile/age/blob/main/README.md\n- FiloSottile/age di GitHub: https://github.com/FiloSottile/age\n\nDibuat dengan bantuan AI. Informasi umum untuk edukasi.\n\n#age #enkripsi #terminal #keamanan #edukasiai #abidinai"
+}

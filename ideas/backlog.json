@@ -46,7 +46,7 @@
   },
   {
     "id": "20261213-002",
-    "status": "new",
+    "status": "used",
     "researched_at": "2026-12-13",
     "topic": "age: enkripsi file lewat terminal dalam 3 perintah",
     "tool": "age",
@@ -90,7 +90,8 @@
         "title": "GitHub Trending Dec 5, 2026: AI Agents, Video Tools, Security",
         "url": "https://startupcorners.com/digest/devtools-digest-2026-12-05"
       }
-    ]
+    ],
+    "used_slug": "20261216-age-enkripsi-file-3-perintah"
   },
   {
     "id": "20261213-003",
