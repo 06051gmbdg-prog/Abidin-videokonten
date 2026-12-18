@@ -250,7 +250,7 @@
   },
   {
     "id": "20261213-006",
-    "status": "new",
+    "status": "used",
     "researched_at": "2026-12-13",
     "topic": "Cara membaca dokumentasi MDN tanpa pusing",
     "tool": "MDN Web Docs",
@@ -298,7 +298,8 @@
         "title": "How to Use Mozilla Developer Network (MDN) - Codecademy",
         "url": "https://www.codecademy.com/article/how-to-use-mozilla-network-documentation-mdn"
       }
-    ]
+    ],
+    "used_slug": "20261218-cara-baca-dokumentasi-mdn"
   },
   {
     "id": "20261214-007",

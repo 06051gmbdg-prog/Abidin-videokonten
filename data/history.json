@@ -54,5 +54,19 @@
       }
     ],
     "failed": []
+  },
+  {
+    "date": "2026-12-18",
+    "slug": "20261218-cara-baca-dokumentasi-mdn",
+    "topic": "Membaca dokumentasi MDN secara efisien",
+    "idea_id": "20261213-006",
+    "posts": [
+      {
+        "target": "facebook-edukasi-ai",
+        "id": "6b254fcba03edf1240c0c5f2",
+        "dueAt": "2026-12-18T15:37:50.872Z"
+      }
+    ],
+    "failed": []
   }
 ]

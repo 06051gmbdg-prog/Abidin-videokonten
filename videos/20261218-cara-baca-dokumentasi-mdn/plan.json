@@ -1,0 +1,184 @@
+{
+  "slug": "20261218-cara-baca-dokumentasi-mdn",
+  "title": "Cara membaca dokumentasi MDN tanpa pusing",
+  "topic": "Membaca dokumentasi MDN secara efisien",
+  "tool": "MDN Web Docs",
+  "sections": [
+    "MASALAH",
+    "APA ITU",
+    "CARA BACA",
+    "JALUR BELAJAR"
+  ],
+  "sources": [
+    {
+      "title": "MDN: Learn web development",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+    },
+    {
+      "title": "MDN content repo: Learn web development",
+      "url": "https://github.com/mdn/content/blob/main/files/en-us/learn_web_development/index.md?plain=1"
+    },
+    {
+      "title": "Codecademy: How to use Mozilla Developer Network documentation (MDN)",
+      "url": "https://www.codecademy.com/article/how-to-use-mozilla-network-documentation-mdn"
+    }
+  ],
+  "caption": "Berhenti cuma nonton tutorial, mulai baca dokumentasi. Caranya: cari lewat search, baca ringkasan dulu, lalu lihat contoh kode. Kamu tidak perlu membaca satu halaman MDN sampai habis. Halaman MDN mana yang paling bikin kamu pusing? Tulis di komentar.",
+  "hashtags": [
+    "mdn",
+    "belajarcoding",
+    "frontend",
+    "webdev",
+    "edukasiai"
+  ],
+  "scenes": [
+    {
+      "section": "MASALAH",
+      "theme": "cream",
+      "label": "baca dokumentasi",
+      "narration": "Berhenti cuma nonton tutorial. Mulai *baca dokumentasi*, dan di video ini kamu lihat caranya tanpa pusing.",
+      "visual": {
+        "type": "title",
+        "big": "BACA DOKUMENTASI",
+        "sub": "tanpa pusing",
+        "chip": "MDN WEB DOCS"
+      }
+    },
+    {
+      "section": "APA ITU",
+      "theme": "navy",
+      "label": "apa itu mdn",
+      "narration": "MDN Web Docs itu dokumentasi web. Isinya lebih dari *empat belas ribu* halaman, tentang H T M L, C S S, J S, H T T P, Web APIs, dan lainnya.",
+      "visual": {
+        "type": "repo",
+        "url": "github.com/mdn/content",
+        "desc": "Dokumentasi MDN mencakup lebih dari 14.000 halaman tentang HTML, CSS, JS, HTTP, Web APIs, dan lainnya.",
+        "tags": [
+          "HTML",
+          "CSS",
+          "JS",
+          "HTTP",
+          "Web APIs"
+        ],
+        "name": "MDN Web Docs"
+      }
+    },
+    {
+      "section": "CARA BACA",
+      "theme": "cream",
+      "label": "tidak perlu semua",
+      "narration": "Banyak banget? Tenang. Artikel MDN tidak perlu kamu baca seluruhnya. Cukup bagian yang *relevan*.",
+      "visual": {
+        "type": "kinetic",
+        "word": "RELEVAN",
+        "sub": "cukup bagian yang kamu perlukan"
+      }
+    },
+    {
+      "section": "CARA BACA",
+      "theme": "navy",
+      "label": "langkah satu",
+      "narration": "Pertama, cari lewat *search*. Ketik apa yang kamu butuh, jangan scroll satu per satu.",
+      "visual": {
+        "type": "flow",
+        "from": "Pertanyaanmu",
+        "fromSub": "apa yang kamu butuh",
+        "via": "Search MDN",
+        "to": [
+          "Ringkasan",
+          "Contoh kode"
+        ]
+      }
+    },
+    {
+      "section": "CARA BACA",
+      "theme": "purple",
+      "label": "langkah dua dan tiga",
+      "narration": "Kedua, baca *ringkasan* dulu. Ketiga, lanjut ke contoh kode. Lalu coba sendiri.",
+      "visual": {
+        "type": "steps",
+        "items": [
+          "Cari lewat search",
+          "Baca ringkasan dulu",
+          "Lanjut ke contoh kode"
+        ]
+      }
+    },
+    {
+      "section": "CARA BACA",
+      "theme": "cream",
+      "label": "sebelum sesudah",
+      "narration": "Jadi bukan baca dari awal sampai akhir. Kamu baca yang perlu saja, dan itu sudah *cukup*.",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "title": "Cara lama",
+          "items": [
+            "Baca dari awal sampai akhir",
+            "Pusing sendiri"
+          ]
+        },
+        "right": {
+          "title": "Cara ini",
+          "items": [
+            "Cari lewat search",
+            "Ringkasan, lalu contoh kode"
+          ]
+        }
+      }
+    },
+    {
+      "section": "JALUR BELAJAR",
+      "theme": "navy",
+      "label": "mulai dari sini",
+      "narration": "Masih pemula? Mulai dari MDN Learn, modul *Getting started*. Isinya setup dan konsep dasar untuk kamu yang belum pernah coding.",
+      "visual": {
+        "type": "grid",
+        "items": [
+          {
+            "name": "MDN Learn",
+            "sub": "tutorial terstruktur front-end",
+            "tag": "MULAI"
+          },
+          {
+            "name": "Getting started",
+            "sub": "setup dan konsep dasar",
+            "tag": "MODUL",
+            "cue": "Getting started"
+          },
+          {
+            "name": "Tantangan",
+            "sub": "menyertai tutorialnya"
+          },
+          {
+            "name": "Sumber lanjutan",
+            "sub": "untuk tahap berikutnya"
+          }
+        ],
+        "note": "untuk yang belum pernah coding"
+      }
+    },
+    {
+      "section": "JALUR BELAJAR",
+      "theme": "cream",
+      "label": "target belajar",
+      "narration": "Materinya membawamu dari pemula ke *nyaman*, bukan ke ahli. Setelah itu kamu siap memakai sumber lanjutan, seperti bagian MDN yang lain.",
+      "visual": {
+        "type": "kinetic",
+        "word": "NYAMAN",
+        "sub": "bukan ahli, dan itu cukup untuk mulai"
+      }
+    },
+    {
+      "section": "JALUR BELAJAR",
+      "theme": "navy",
+      "label": "ajakan",
+      "narration": "Mau lanjut belajar? *Follow* Edukasi AI. Lalu tulis di komentar, halaman MDN mana yang paling bikin kamu pusing?",
+      "visual": {
+        "type": "cta",
+        "sub": "Halaman MDN mana yang bikin kamu pusing?"
+      }
+    }
+  ],
+  "idea_id": "20261213-006"
+}
