@@ -1,0 +1,183 @@
+{
+  "slug": "20261219-markitdown-pdf-word-jadi-markdown",
+  "title": "MarkItDown: ubah PDF, Word, dan PowerPoint jadi Markdown untuk AI",
+  "topic": "Ubah file kantor dan kuliah jadi Markdown",
+  "tool": "MarkItDown",
+  "sections": [
+    "HOOK",
+    "APA ITU",
+    "SETUP",
+    "CATATAN"
+  ],
+  "sources": [
+    {
+      "title": "MarkItDown (GitHub)",
+      "url": "https://github.com/microsoft/markitdown"
+    },
+    {
+      "title": "MarkItDown package (PyPI, instalasi semua format)",
+      "url": "https://github.com/microsoft/markitdown/tree/main/packages/markitdown"
+    },
+    {
+      "title": "MarkItDown README (peringatan input tidak tepercaya)",
+      "url": "https://github.com/microsoft/markitdown/blob/main/README.md"
+    }
+  ],
+  "caption": "Ubah PDF dan Word jadi teks siap AI, cukup lewat satu perintah terminal.\nMarkItDown adalah utilitas Python ringan yang mengubah berbagai file jadi Markdown untuk L L M dan analisis teks.\nIngat: jangan langsung masukkan input yang tidak tepercaya, terutama di aplikasi server.\nFile apa yang mau kamu ubah duluan? Tulis di komentar.",
+  "hashtags": [
+    "markitdown",
+    "markdown",
+    "python",
+    "aiindonesia",
+    "edukasi"
+  ],
+  "scenes": [
+    {
+      "section": "HOOK",
+      "theme": "cream",
+      "label": "file jadi teks ai",
+      "narration": "Ubah *PDF* dan Word jadi teks siap AI, cukup lewat satu perintah terminal. Begini caranya.",
+      "visual": {
+        "type": "title",
+        "big": "MARKITDOWN",
+        "sub": "PDF dan Word jadi teks siap AI",
+        "chip": "TOOL AI"
+      }
+    },
+    {
+      "section": "APA ITU",
+      "theme": "navy",
+      "label": "sebelum dan sesudah",
+      "narration": "Kamu punya PDF, dokumen Word, atau slide PowerPoint? MarkItDown mengubahnya jadi *Markdown*, teks sederhana yang cocok untuk AI.",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "title": "File asli",
+          "items": [
+            "PDF",
+            "Word",
+            "PowerPoint"
+          ]
+        },
+        "right": {
+          "title": "Hasil",
+          "items": [
+            "Markdown",
+            "Siap untuk AI"
+          ]
+        }
+      }
+    },
+    {
+      "section": "APA ITU",
+      "theme": "cream",
+      "label": "utilitas python",
+      "narration": "MarkItDown itu utilitas Python yang *ringan*. Tugasnya mengubah berbagai file jadi Markdown, untuk L L M dan analisis teks.",
+      "visual": {
+        "type": "kinetic",
+        "word": "RINGAN",
+        "sub": "utilitas Python untuk Markdown"
+      }
+    },
+    {
+      "section": "APA ITU",
+      "theme": "purple",
+      "label": "alur kerja",
+      "narration": "Alurnya simpel. File kamu masuk, MarkItDown *memproses*, lalu keluar Markdown yang siap dipakai.",
+      "visual": {
+        "type": "flow",
+        "from": "File kamu",
+        "fromSub": "PDF, Word, PowerPoint",
+        "via": "MarkItDown",
+        "to": [
+          "Markdown",
+          "L L M",
+          "Analisis teks"
+        ]
+      }
+    },
+    {
+      "section": "SETUP",
+      "theme": "navy",
+      "label": "langkah 1 pasang",
+      "narration": "Pasang dulu lewat pip. Pilih format yang kamu perlukan: *PDF*, Word, dan PowerPoint.",
+      "visual": {
+        "type": "terminal",
+        "title": "terminal",
+        "lines": [
+          {
+            "text": "pip install 'markitdown[pdf, docx, pptx]'"
+          }
+        ],
+        "note": "pasang per format"
+      }
+    },
+    {
+      "section": "SETUP",
+      "theme": "cream",
+      "label": "pilihan instalasi",
+      "narration": "Mau hemat? Pasang per *format*. Mau lengkap? Pakai *all*, semua format dari PyPI.",
+      "visual": {
+        "type": "grid",
+        "items": [
+          {
+            "name": "Per format",
+            "sub": "pdf, docx, pptx",
+            "cue": "format"
+          },
+          {
+            "name": "Semua format",
+            "sub": "markitdown[all]",
+            "cue": "all"
+          }
+        ],
+        "note": "pilih sesuai kebutuhanmu"
+      }
+    },
+    {
+      "section": "SETUP",
+      "theme": "navy",
+      "label": "langkah 2 konversi",
+      "narration": "Lalu ubah filenya. Ketik markitdown, nama file PDF kamu, opsi o, dan nama file *hasil*. Selesai, Markdown-nya siap.",
+      "visual": {
+        "type": "terminal",
+        "title": "terminal",
+        "lines": [
+          {
+            "text": "markitdown path-to-file.pdf -o document.md"
+          },
+          {
+            "text": "ganti dengan nama file kamu",
+            "dim": true
+          }
+        ],
+        "note": "hasil tersimpan di document.md"
+      }
+    },
+    {
+      "section": "CATATAN",
+      "theme": "cream",
+      "label": "peringatan",
+      "narration": "Satu catatan penting: jangan langsung masukkan input yang *tidak tepercaya*, terutama di aplikasi server. Itu peringatan dari README-nya.",
+      "visual": {
+        "type": "steps",
+        "items": [
+          "Input tidak tepercaya jangan langsung masuk",
+          "Terutama di aplikasi server",
+          "Ini peringatan dari README"
+        ]
+      }
+    },
+    {
+      "section": "CATATAN",
+      "theme": "navy",
+      "label": "ikuti dan komentar",
+      "narration": "Follow Edukasi AI, lalu tulis di komentar: file apa yang mau kamu *ubah* duluan?",
+      "visual": {
+        "type": "cta",
+        "sub": "File apa yang mau kamu ubah duluan?"
+      }
+    }
+  ],
+  "idea_id": "20261214-007"
+}

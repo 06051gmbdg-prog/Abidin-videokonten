@@ -303,7 +303,7 @@
   },
   {
     "id": "20261214-007",
-    "status": "new",
+    "status": "used",
     "researched_at": "2026-12-14",
     "topic": "MarkItDown: ubah PDF, Word, dan PowerPoint jadi Markdown untuk AI",
     "tool": "MarkItDown (microsoft/markitdown)",
@@ -347,7 +347,8 @@
         "title": "markitdown/README.md (GitHub)",
         "url": "https://github.com/microsoft/markitdown/blob/main/README.md"
       }
-    ]
+    ],
+    "used_slug": "20261219-markitdown-pdf-word-jadi-markdown"
   },
   {
     "id": "20261214-008",

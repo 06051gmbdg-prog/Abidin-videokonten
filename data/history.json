@@ -68,5 +68,19 @@
       }
     ],
     "failed": []
+  },
+  {
+    "date": "2026-12-19",
+    "slug": "20261219-markitdown-pdf-word-jadi-markdown",
+    "topic": "Ubah file kantor dan kuliah jadi Markdown",
+    "idea_id": "20261214-007",
+    "posts": [
+      {
+        "target": "facebook-edukasi-ai",
+        "id": "6b25ddd09707a666005c8a00",
+        "dueAt": "2026-12-19T12:00:00.000Z"
+      }
+    ],
+    "failed": []
   }
 ]

@@ -1,0 +1,4 @@
+{
+  "title": "MarkItDown: ubah PDF, Word, dan PowerPoint jadi Markdown untuk AI",
+  "caption": "Ubah PDF dan Word jadi teks siap AI, cukup lewat satu perintah terminal.\nMarkItDown adalah utilitas Python ringan yang mengubah berbagai file jadi Markdown untuk L L M dan analisis teks.\nIngat: jangan langsung masukkan input yang tidak tepercaya, terutama di aplikasi server.\nFile apa yang mau kamu ubah duluan? Tulis di komentar.\n\nSumber:\n- MarkItDown (GitHub): https://github.com/microsoft/markitdown\n- MarkItDown package (PyPI, instalasi semua format): https://github.com/microsoft/markitdown/tree/main/packages/markitdown\n- MarkItDown README (peringatan input tidak tepercaya): https://github.com/microsoft/markitdown/blob/main/README.md\n\nDibuat dengan bantuan AI. Informasi umum untuk edukasi.\n\n#markitdown #markdown #python #aiindonesia #edukasi #abidinai"
+}
