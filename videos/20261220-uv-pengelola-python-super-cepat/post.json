@@ -1,0 +1,4 @@
+{
+  "title": "uv: satu tool untuk paket, versi Python, dan script",
+  "caption": "Bingung antara pip, venv, dan versi Python? uv adalah pengelola paket dan proyek Python yang sangat cepat, ditulis dengan Rust. Di video ini ada tiga perintah: pasang uv, uv add --script, lalu uv run. Script apa yang ingin kamu coba jalankan dengan uv? Tulis di komentar.\n\nSumber:\n- uv Documentation (Astral): https://docs.astral.sh/uv/\n\nDibuat dengan bantuan AI. Informasi umum untuk edukasi.\n\n#python #uv #belajarcoding #edukasiai #programmer #abidinai"
+}

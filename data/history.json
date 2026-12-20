@@ -82,5 +82,19 @@
       }
     ],
     "failed": []
+  },
+  {
+    "date": "2026-12-20",
+    "slug": "20261220-uv-pengelola-python-super-cepat",
+    "topic": "uv, pengelola paket dan proyek Python",
+    "idea_id": "20261214-008",
+    "posts": [
+      {
+        "target": "facebook-edukasi-ai",
+        "id": "6b272a6b544619e160d3522b",
+        "dueAt": "2026-12-20T12:00:00.000Z"
+      }
+    ],
+    "failed": []
   }
 ]

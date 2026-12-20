@@ -352,7 +352,7 @@
   },
   {
     "id": "20261214-008",
-    "status": "new",
+    "status": "used",
     "researched_at": "2026-12-14",
     "topic": "uv: pengelola Python super cepat pengganti pip + venv",
     "tool": "uv (astral-sh/uv)",
@@ -396,7 +396,8 @@
         "title": "Installing and managing Python (uv docs)",
         "url": "https://github.com/astral-sh/uv/blob/main/docs/guides/install-python.md"
       }
-    ]
+    ],
+    "used_slug": "20261220-uv-pengelola-python-super-cepat"
   },
   {
     "id": "20261214-009",

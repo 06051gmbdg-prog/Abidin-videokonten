@@ -1,0 +1,156 @@
+{
+  "slug": "20261220-uv-pengelola-python-super-cepat",
+  "title": "uv: satu tool untuk paket, versi Python, dan script",
+  "topic": "uv, pengelola paket dan proyek Python",
+  "tool": "uv",
+  "sections": [
+    "MASALAH",
+    "APA ITU",
+    "FITUR",
+    "CARA",
+    "PENUTUP"
+  ],
+  "sources": [
+    {
+      "title": "uv Documentation (Astral)",
+      "url": "https://docs.astral.sh/uv/"
+    }
+  ],
+  "caption": "Bingung antara pip, venv, dan versi Python? uv adalah pengelola paket dan proyek Python yang sangat cepat, ditulis dengan Rust. Di video ini ada tiga perintah: pasang uv, uv add --script, lalu uv run. Script apa yang ingin kamu coba jalankan dengan uv? Tulis di komentar.",
+  "hashtags": [
+    "python",
+    "uv",
+    "belajarcoding",
+    "edukasiai",
+    "programmer"
+  ],
+  "scenes": [
+    {
+      "section": "MASALAH",
+      "theme": "cream",
+      "label": "pip venv python",
+      "narration": "Bingung antara pip, venv, dan versi Python? Ada satu tool bernama *uv* yang mengurus ketiganya, dan super cepat.",
+      "visual": {
+        "type": "title",
+        "big": "UV",
+        "sub": "pengelola Python super cepat",
+        "chip": "PYTHON"
+      }
+    },
+    {
+      "section": "APA ITU",
+      "theme": "navy",
+      "label": "apa itu uv",
+      "narration": "uv adalah pengelola paket dan proyek Python. Ditulis dengan *Rust*, hasilnya sangat cepat.",
+      "visual": {
+        "type": "kinetic",
+        "word": "CEPAT",
+        "sub": "ditulis dengan Rust"
+      }
+    },
+    {
+      "section": "APA ITU",
+      "theme": "cream",
+      "label": "yang diurus uv",
+      "narration": "Kamu tidak perlu pusing satu-satu. uv mengelola paket dan proyek, bahkan bisa memasang dan mengelola *versi Python*.",
+      "visual": {
+        "type": "grid",
+        "items": [
+          {
+            "name": "Paket",
+            "sub": "pengelola paket",
+            "cue": "paket"
+          },
+          {
+            "name": "Proyek",
+            "sub": "pengelola proyek",
+            "cue": "proyek"
+          },
+          {
+            "name": "Versi Python",
+            "sub": "pasang dan kelola",
+            "cue": "versi"
+          }
+        ],
+        "note": "semua dari satu tool"
+      }
+    },
+    {
+      "section": "FITUR",
+      "theme": "navy",
+      "label": "kompatibel pip",
+      "narration": "Sudah terbiasa dengan pip? Aman. uv menyediakan antarmuka yang *kompatibel* dengan perintah pip, pip tools, dan virtualenv yang umum.",
+      "visual": {
+        "type": "flow",
+        "from": "uv",
+        "fromSub": "antarmuka kompatibel pip",
+        "via": "perintah umum",
+        "to": [
+          "pip",
+          "pip-tools",
+          "virtualenv"
+        ]
+      }
+    },
+    {
+      "section": "CARA",
+      "theme": "cream",
+      "label": "perintah 1: pasang",
+      "narration": "Perintah pertama: *pasang* uv. Di macOS dan Linux, jalankan ini. Di Windows, pakai PowerShell.",
+      "visual": {
+        "type": "terminal",
+        "title": "macOS / Linux",
+        "lines": [
+          {
+            "text": "curl -LsSf https://astral.sh/uv/install.sh | sh"
+          }
+        ],
+        "note": "Windows: lewat PowerShell"
+      }
+    },
+    {
+      "section": "CARA",
+      "theme": "purple",
+      "label": "script satu file",
+      "narration": "Sekarang script satu file. uv bisa mengelola *dependensi* dan environment-nya, jadi kamu tidak perlu menyiapkan sendiri.",
+      "visual": {
+        "type": "steps",
+        "items": [
+          "Tulis satu file script",
+          "uv kelola dependensinya",
+          "uv kelola environment-nya"
+        ]
+      }
+    },
+    {
+      "section": "CARA",
+      "theme": "navy",
+      "label": "perintah 2 dan 3",
+      "narration": "Perintah kedua, tambahkan dependensi ke script dengan uv add script. Perintah ketiga, *uv run* diikuti nama file. Selesai.",
+      "visual": {
+        "type": "terminal",
+        "title": "script satu file",
+        "lines": [
+          {
+            "text": "uv add --script example.py"
+          },
+          {
+            "text": "uv run example.py"
+          }
+        ],
+        "note": "tambahkan nama paket yang kamu butuhkan"
+      }
+    },
+    {
+      "section": "PENUTUP",
+      "theme": "cream",
+      "label": "ajakan",
+      "narration": "Jadi, pip, venv, dan versi Python tidak lagi bikin bingung. Follow Edukasi AI, dan tulis di komentar: script apa yang mau kamu coba jalankan pakai *uv*?",
+      "visual": {
+        "type": "cta",
+        "sub": "Script apa yang mau kamu jalankan dengan uv?"
+      }
+    }
+  ],
+  "idea_id": "20261214-008"
+}
