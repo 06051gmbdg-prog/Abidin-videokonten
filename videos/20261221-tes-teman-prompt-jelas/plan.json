@@ -1,0 +1,166 @@
+{
+  "slug": "20261221-tes-teman-prompt-jelas",
+  "title": "Tes rekan kerja: cara menulis prompt yang jelas",
+  "topic": "Menulis prompt yang jelas dengan tes teman",
+  "tool": "Prompt Jelas",
+  "sections": [
+    "HOOK",
+    "APA ITU",
+    "TEMPLATE",
+    "TES TEMAN",
+    "PENUTUP"
+  ],
+  "sources": [
+    {
+      "title": "Claude Prompting Best Practices (Anthropic Docs)",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+    }
+  ],
+  "caption": "Prompt kamu sudah jelas? Tes dulu ke teman sebelum kirim ke AI. Pakai template: tugas, konteks, format output, batasan. Kalau temanmu bingung, AI juga akan bingung. Prompt apa yang mau kamu tes duluan? Tulis di komentar.",
+  "hashtags": [
+    "promptai",
+    "tipsai",
+    "aiindonesia",
+    "edukasi",
+    "produktivitas"
+  ],
+  "scenes": [
+    {
+      "section": "HOOK",
+      "theme": "cream",
+      "label": "tes prompt",
+      "narration": "Prompt kamu sudah jelas? *Tes* dulu ke teman, sebelum kamu kirim ke AI.",
+      "visual": {
+        "type": "kinetic",
+        "word": "TES DULU",
+        "sub": "ke teman, sebelum ke AI"
+      }
+    },
+    {
+      "section": "APA ITU",
+      "theme": "navy",
+      "label": "samar vs jelas",
+      "narration": "Prompt samar menghasilkan jawaban samar. AI merespons dengan baik instruksi yang *jelas* dan eksplisit.",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "title": "Prompt samar",
+          "items": [
+            "Tugas tidak jelas",
+            "Konteks kosong",
+            "Jawaban samar"
+          ]
+        },
+        "right": {
+          "title": "Prompt jelas",
+          "items": [
+            "Tugas spesifik",
+            "Konteks cukup",
+            "Output terarah"
+          ]
+        }
+      }
+    },
+    {
+      "section": "APA ITU",
+      "theme": "cream",
+      "label": "analogi",
+      "narration": "Anggap AI itu karyawan baru yang brilian, tapi belum tahu norma dan alur kerjamu. Dia butuh *arahan*, bukan tebak-tebakan.",
+      "visual": {
+        "type": "title",
+        "big": "KARYAWAN BARU",
+        "sub": "brilian, tapi belum tahu alur kerjamu",
+        "chip": "ANALOGI"
+      }
+    },
+    {
+      "section": "TEMPLATE",
+      "theme": "navy",
+      "label": "template empat bagian",
+      "narration": "Pakai template empat bagian. *Tugas*: apa yang kamu mau. Konteks: latar belakangnya. Format output: bentuk jawabannya. Terakhir *batasan*: apa yang harus dihindari.",
+      "visual": {
+        "type": "grid",
+        "items": [
+          {
+            "name": "Tugas",
+            "sub": "apa yang kamu mau",
+            "tag": "1",
+            "cue": "Tugas"
+          },
+          {
+            "name": "Konteks",
+            "sub": "latar belakangnya",
+            "tag": "2",
+            "cue": "Konteks"
+          },
+          {
+            "name": "Format output",
+            "sub": "bentuk jawabannya",
+            "tag": "3",
+            "cue": "Format"
+          },
+          {
+            "name": "Batasan",
+            "sub": "apa yang dihindari",
+            "tag": "4",
+            "cue": "batasan"
+          }
+        ],
+        "note": "Template siap pakai"
+      }
+    },
+    {
+      "section": "TEMPLATE",
+      "theme": "cream",
+      "label": "minta eksplisit",
+      "narration": "Menjelaskan output secara spesifik dapat meningkatkan hasil. Mau AI melakukan lebih dari yang diminta? Minta secara *eksplisit*, jangan berharap dia menebak.",
+      "visual": {
+        "type": "kinetic",
+        "word": "EKSPLISIT",
+        "sub": "jangan biarkan AI menebak"
+      }
+    },
+    {
+      "section": "TES TEMAN",
+      "theme": "purple",
+      "label": "tes kuncinya",
+      "narration": "Sekarang tesnya. Tunjukkan prompt ke teman yang tidak tahu konteksnya. Kalau dia *bingung*, AI juga akan bingung.",
+      "visual": {
+        "type": "steps",
+        "items": [
+          "Tulis prompt kamu",
+          "Tunjukkan ke teman tanpa konteks",
+          "Perhatikan: dia bingung?",
+          "Kalau ya, prompt belum jelas"
+        ]
+      }
+    },
+    {
+      "section": "TES TEMAN",
+      "theme": "navy",
+      "label": "hasil tes",
+      "narration": "Kalau teman paham, kirim ke AI. Kalau dia bingung, *perbaiki* dulu tugas, konteks, format, atau batasannya.",
+      "visual": {
+        "type": "flow",
+        "from": "Prompt kamu",
+        "fromSub": "tes ke teman",
+        "via": "Teman",
+        "to": [
+          "Paham: kirim ke AI",
+          "Bingung: perbaiki dulu"
+        ]
+      }
+    },
+    {
+      "section": "PENUTUP",
+      "theme": "cream",
+      "label": "penutup",
+      "narration": "Satu tes kecil bikin prompt lebih jelas. Follow Edukasi AI, dan tulis di komentar: prompt apa yang mau kamu tes duluan?",
+      "visual": {
+        "type": "cta",
+        "sub": "Prompt apa yang mau kamu tes duluan?"
+      }
+    }
+  ],
+  "idea_id": "20261214-012"
+}

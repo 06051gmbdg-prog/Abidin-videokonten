@@ -537,7 +537,7 @@
   },
   {
     "id": "20261214-012",
-    "status": "new",
+    "status": "used",
     "researched_at": "2026-12-14",
     "topic": "Tes rekan kerja: cara menulis prompt yang jelas",
     "tool": "",
@@ -573,6 +573,7 @@
         "title": "Prompting best practices - Claude Platform Docs",
         "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
       }
-    ]
+    ],
+    "used_slug": "20261221-tes-teman-prompt-jelas"
   }
 ]

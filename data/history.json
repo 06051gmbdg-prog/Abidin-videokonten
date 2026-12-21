@@ -96,5 +96,19 @@
       }
     ],
     "failed": []
+  },
+  {
+    "date": "2026-12-21",
+    "slug": "20261221-tes-teman-prompt-jelas",
+    "topic": "Menulis prompt yang jelas dengan tes teman",
+    "idea_id": "20261214-012",
+    "posts": [
+      {
+        "target": "facebook-edukasi-ai",
+        "id": "6b287ff1f2c012c1b7953716",
+        "dueAt": "2026-12-21T12:00:00.000Z"
+      }
+    ],
+    "failed": []
   }
 ]
