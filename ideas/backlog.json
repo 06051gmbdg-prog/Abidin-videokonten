@@ -575,5 +575,285 @@
       }
     ],
     "used_slug": "20261221-tes-teman-prompt-jelas"
+  },
+  {
+    "id": "20261221-013",
+    "status": "new",
+    "researched_at": "2026-12-21",
+    "topic": "Ollama: jalankan model AI langsung di laptop sendiri",
+    "tool": "Ollama",
+    "pillar": "tool-gratis",
+    "hook": "Jalankan model AI langsung di laptopmu sendiri",
+    "angle": "Ollama adalah aplikasi dan CLI untuk mengunduh lalu menjalankan model terbuka di komputer sendiri. Setup-nya cuma 2-3 perintah: install, ollama pull, ollama run. Sebutkan juga bahwa model besar butuh RAM atau VRAM yang cukup, jadi pilih model kecil dulu.",
+    "why_now": "Quickstart resmi Ollama sekarang memakai model Gemma 4 sebagai contoh, dan ada opsi model cloud untuk komputer tanpa GPU. Cocok untuk pelajar yang ingin mencoba AI offline.",
+    "score": 8,
+    "facts": [
+      {
+        "claim": "Ollama bisa diunduh untuk macOS, Windows, atau Linux.",
+        "source_url": "https://docs.ollama.com/quickstart"
+      },
+      {
+        "claim": "Perintah 'ollama run gemma4:e2b' mengunduh model dan memulai chat di komputer kita.",
+        "source_url": "https://docs.ollama.com/quickstart"
+      },
+      {
+        "claim": "Menjalankan Gemma 4 E2B di komputer sendiri tidak membutuhkan API key.",
+        "source_url": "https://docs.ollama.com/quickstart"
+      },
+      {
+        "claim": "Dengan VRAM terbatas, Ollama bisa memakai RAM sistem, tetapi respons bisa lebih lambat.",
+        "source_url": "https://docs.ollama.com/quickstart"
+      },
+      {
+        "claim": "Model cloud berjalan di server Ollama, sehingga tidak perlu unduhan model dan cepat di komputer apa pun.",
+        "source_url": "https://ollama.com/download/windows"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Quickstart - Ollama",
+        "url": "https://docs.ollama.com/quickstart"
+      },
+      {
+        "title": "GitHub - ollama/ollama",
+        "url": "https://github.com/ollama/ollama"
+      },
+      {
+        "title": "Download Ollama on Windows",
+        "url": "https://ollama.com/download/windows"
+      }
+    ]
+  },
+  {
+    "id": "20261221-014",
+    "status": "new",
+    "researched_at": "2026-12-21",
+    "topic": "ripgrep (rg): cari kata di seluruh folder proyek dengan cepat",
+    "tool": "ripgrep",
+    "pillar": "tool-gratis",
+    "hook": "Cari satu kata di ribuan file dalam detik",
+    "angle": "Tunjukkan bahwa ripgrep mencari pola teks di semua file di folder, mengabaikan file yang ada di .gitignore, sehingga hasilnya bersih. Demo: install, lalu `rg 'TODO'` di proyek kuliah. Berguna untuk memahami repo orang lain.",
+    "why_now": "Evergreen. Mencari fungsi atau kata di repo besar adalah skill dasar pemula coding, dan README resminya masih diperbarui (versi Rust minimum terbaru tercantum).",
+    "score": 7,
+    "facts": [
+      {
+        "claim": "ripgrep adalah alat pencari berbasis baris yang mencari pola regex secara rekursif di direktori saat ini.",
+        "source_url": "https://github.com/burntsushi/ripgrep"
+      },
+      {
+        "claim": "Secara default ripgrep menghormati aturan gitignore dan melewati file/direktori tersembunyi serta file biner.",
+        "source_url": "https://github.com/burntsushi/ripgrep"
+      },
+      {
+        "claim": "ripgrep mendukung Windows, macOS, dan Linux.",
+        "source_url": "https://github.com/burntsushi/ripgrep"
+      },
+      {
+        "claim": "Nama biner ripgrep adalah rg. Contoh instalasi: 'brew install ripgrep' atau 'winget install BurntSushi.ripgrep.MSVC'.",
+        "source_url": "https://github.com/BurntSushi/ripgrep/blob/master/README.md"
+      },
+      {
+        "claim": "Lisensi ganda: MIT atau UNLICENSE.",
+        "source_url": "https://github.com/burntsushi/ripgrep"
+      }
+    ],
+    "sources": [
+      {
+        "title": "GitHub - BurntSushi/ripgrep",
+        "url": "https://github.com/burntsushi/ripgrep"
+      },
+      {
+        "title": "ripgrep/README.md",
+        "url": "https://github.com/BurntSushi/ripgrep/blob/master/README.md"
+      },
+      {
+        "title": "ripgrep (situs resmi)",
+        "url": "https://ripgrep.dev/"
+      }
+    ]
+  },
+  {
+    "id": "20261221-015",
+    "status": "new",
+    "researched_at": "2026-12-21",
+    "topic": "Have I Been Pwned: cek apakah email atau password pernah bocor",
+    "tool": "Have I Been Pwned",
+    "pillar": "keamanan-digital",
+    "hook": "Emailmu mungkin pernah bocor, begini cara cek aman",
+    "angle": "Tunjukkan cara cek email di haveibeenpwned.com dan cara kerja Pwned Passwords yang tidak mengirim password utuh (k-anonymity, hanya 5 karakter awal hash). Tutup dengan langkah lanjut: ganti password yang bocor, pakai password unik, aktifkan 2FA. Ingatkan untuk selalu mengetik alamat situs resminya sendiri.",
+    "why_now": "Panduan pengecekan kebocoran data banyak diperbarui pada Desember 2026. Akhir tahun cocok untuk bersih-bersih akun.",
+    "score": 8,
+    "facts": [
+      {
+        "claim": "Pwned Passwords memakai model k-anonymity, jadi password lengkap atau hash lengkapnya tidak dikirim ke layanan.",
+        "source_url": "https://haveibeenpwned.com/Passwords"
+      },
+      {
+        "claim": "Password di-hash secara lokal dan hanya 5 karakter pertama hash SHA-1 yang dikirim ke API.",
+        "source_url": "https://haveibeenpwned.com/Passwords"
+      },
+      {
+        "claim": "Layanan mengembalikan daftar sufiks yang cocok, dan perbandingan penuh dilakukan di sisi pengguna.",
+        "source_url": "https://haveibeenpwned.com/Passwords"
+      },
+      {
+        "claim": "Pwned Passwords memakai 5 karakter untuk pencarian k-anonymity, sedangkan pencarian email memakai 6 karakter.",
+        "source_url": "https://haveibeenpwned.com/API/v3"
+      },
+      {
+        "claim": "Menurut panduan pihak ketiga, ditemukannya email di daftar bocoran tidak otomatis berarti inbox diakses orang lain.",
+        "source_url": "https://helpdeskgeek.com/check-email-data-breach/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Have I Been Pwned: Pwned Passwords",
+        "url": "https://haveibeenpwned.com/Passwords"
+      },
+      {
+        "title": "Have I Been Pwned: API Documentation",
+        "url": "https://haveibeenpwned.com/API/v3"
+      },
+      {
+        "title": "How to Check If Your Email Was Compromised in a Data Breach",
+        "url": "https://helpdeskgeek.com/check-email-data-breach/"
+      }
+    ]
+  },
+  {
+    "id": "20261221-016",
+    "status": "new",
+    "researched_at": "2026-12-21",
+    "topic": "Token AI: kenapa AI menghitung teks bukan per kata",
+    "tool": "",
+    "pillar": "konsep-tech",
+    "hook": "Kenapa AI menghitung teksmu bukan per kata?",
+    "angle": "Analogi: token itu seperti potongan puzzle kata. Bisa satu kata, sebagian kata, atau tanda baca. Jelaskan bahwa jumlah token tidak sama dengan jumlah kata, dan bahasa lain bisa punya rasio berbeda, lalu tunjukkan cara mencoba Tokenizer.",
+    "why_now": "Panduan resmi OpenAI membahas input, output, dan reasoning token. Ini membantu pemula memahami batas pemakaian dan biaya chatbot dan API.",
+    "score": 7,
+    "facts": [
+      {
+        "claim": "Token adalah unit yang dipakai model OpenAI untuk memproses teks.",
+        "source_url": "https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them"
+      },
+      {
+        "claim": "Satu token bisa berupa karakter, bagian kata, kata utuh, atau tanda baca.",
+        "source_url": "https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them"
+      },
+      {
+        "claim": "Satu token kira-kira 4 karakter, dan 100 token kira-kira 75 kata (perkiraan untuk teks Inggris).",
+        "source_url": "https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them"
+      },
+      {
+        "claim": "Hubungan karakter, kata, dan token bisa berbeda di bahasa lain.",
+        "source_url": "https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them"
+      },
+      {
+        "claim": "Reasoning token tidak terlihat sebagai teks jawaban, tetapi dihitung sebagai output dan ditagih sebagai output token.",
+        "source_url": "https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Understanding and counting tokens - OpenAI Help Center",
+        "url": "https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them"
+      },
+      {
+        "title": "Advanced usage - OpenAI API docs",
+        "url": "https://developers.openai.com/api/docs/guides/advanced-usage"
+      }
+    ]
+  },
+  {
+    "id": "20261221-017",
+    "status": "new",
+    "researched_at": "2026-12-21",
+    "topic": "RAG: AI ujian open-book dengan dokumenmu",
+    "tool": "",
+    "pillar": "konsep-tech",
+    "hook": "AI ujian open-book: begini cara kerja RAG",
+    "angle": "Analogi: model itu mahasiswa yang hanya ingat materi lama, dan RAG membolehkannya membuka buku catatan sebelum menjawab. Urutannya: dokumen dipecah dan diubah jadi embedding, dicari yang paling mirip dengan pertanyaan, lalu disisipkan ke prompt. Sebutkan juga bahwa kualitas pencarian menentukan kualitas jawaban.",
+    "why_now": "RAG adalah istilah yang sering muncul di lowongan dan tutorial AI. Dokumentasi Microsoft Foundry tentang RAG diperbarui sekitar sebulan lalu.",
+    "score": 8,
+    "facts": [
+      {
+        "claim": "RAG adalah pola yang menggabungkan pencarian dengan LLM agar respons berlandaskan data kita.",
+        "source_url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation"
+      },
+      {
+        "claim": "RAG mengambil konten relevan dari data kita dan memasukkannya ke input model.",
+        "source_url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation"
+      },
+      {
+        "claim": "LLM dilatih dengan data publik yang tersedia saat pelatihan, sehingga tidak selalu cukup untuk dokumen pribadi atau informasi terbaru.",
+        "source_url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation"
+      },
+      {
+        "claim": "Embedding adalah representasi numerik dari teks yang menangkap makna, dan vector database menyimpan embedding tersebut.",
+        "source_url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/retrieval-augmented-generation-options/what-is-rag.html"
+      },
+      {
+        "claim": "Hasil pencarian (konteks) ditambahkan ke prompt yang berisi pertanyaan sebelum dikirim ke LLM.",
+        "source_url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/retrieval-augmented-generation-options/what-is-rag.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Retrieval augmented generation (RAG) and indexes - Microsoft Foundry",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation"
+      },
+      {
+        "title": "Understanding Retrieval Augmented Generation - AWS Prescriptive Guidance",
+        "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/retrieval-augmented-generation-options/what-is-rag.html"
+      }
+    ]
+  },
+  {
+    "id": "20261221-018",
+    "status": "new",
+    "researched_at": "2026-12-21",
+    "topic": "README profil GitHub: halaman depan portofolio pemula",
+    "tool": "GitHub profile README",
+    "pillar": "karier-skill",
+    "hook": "Profil GitHub kosong? Ini halaman depan portofoliomu",
+    "angle": "Langkah praktis: buat repo bernama sama dengan username, isi README.md, lalu pin proyek terbaik dan beri README jelas di tiap proyek. Tambahkan peringatan privasi: jangan taruh data pribadi di README.",
+    "why_now": "Awal tahun adalah waktu mahasiswa dan fresh graduate menyiapkan magang dan lamaran. Dokumen GitHub punya tutorial resmi untuk menjadikan profil sebagai pelengkap CV.",
+    "score": 8,
+    "facts": [
+      {
+        "claim": "GitHub menampilkan profile README jika ada repositori dengan nama sama dengan username, berisi README.md di root, dan file itu ada isinya.",
+        "source_url": "https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme"
+      },
+      {
+        "claim": "Dibanding bio, profile README lebih fleksibel untuk menampilkan keahlian dan minat.",
+        "source_url": "https://docs.github.com/en/account-and-profile/tutorials/using-your-github-profile-to-enhance-your-resume"
+      },
+      {
+        "claim": "README proyek adalah tempat yang tepat untuk memberi gambaran singkat tentang proyek.",
+        "source_url": "https://docs.github.com/en/account-and-profile/tutorials/using-your-github-profile-to-enhance-your-resume"
+      },
+      {
+        "claim": "Profile README bisa memakai GitHub Flavored Markdown, termasuk emoji, gambar, dan GIF.",
+        "source_url": "https://docs.github.com/en/account-and-profile/concepts/personal-profile"
+      },
+      {
+        "claim": "Walau profil diset privat, README dan foto profil tetap terlihat publik.",
+        "source_url": "https://docs.github.com/en/account-and-profile/concepts/personal-profile"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Managing your profile README - GitHub Docs",
+        "url": "https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme"
+      },
+      {
+        "title": "Using your GitHub profile to enhance your resume - GitHub Docs",
+        "url": "https://docs.github.com/en/account-and-profile/tutorials/using-your-github-profile-to-enhance-your-resume"
+      },
+      {
+        "title": "About your profile - GitHub Docs",
+        "url": "https://docs.github.com/en/account-and-profile/concepts/personal-profile"
+      }
+    ]
   }
 ]
