@@ -110,5 +110,19 @@
       }
     ],
     "failed": []
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "20261222-ollama-ai-di-laptop-sendiri",
+    "topic": "Menjalankan model AI lokal dengan Ollama",
+    "idea_id": "20261221-013",
+    "posts": [
+      {
+        "target": "facebook-edukasi-ai",
+        "id": "6b296c49a56bea5a8030eda8",
+        "dueAt": "2026-12-22T12:00:00.000Z"
+      }
+    ],
+    "failed": []
   }
 ]

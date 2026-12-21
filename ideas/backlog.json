@@ -578,7 +578,7 @@
   },
   {
     "id": "20261221-013",
-    "status": "new",
+    "status": "used",
     "researched_at": "2026-12-21",
     "topic": "Ollama: jalankan model AI langsung di laptop sendiri",
     "tool": "Ollama",
@@ -622,7 +622,8 @@
         "title": "Download Ollama on Windows",
         "url": "https://ollama.com/download/windows"
       }
-    ]
+    ],
+    "used_slug": "20261222-ollama-ai-di-laptop-sendiri"
   },
   {
     "id": "20261221-014",

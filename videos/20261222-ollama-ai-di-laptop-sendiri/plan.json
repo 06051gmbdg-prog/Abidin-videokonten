@@ -1,0 +1,165 @@
+{
+  "slug": "20261222-ollama-ai-di-laptop-sendiri",
+  "title": "Ollama: jalankan model AI langsung di laptop sendiri",
+  "topic": "Menjalankan model AI lokal dengan Ollama",
+  "tool": "Ollama",
+  "sections": [
+    "HOOK",
+    "APA ITU",
+    "CARA",
+    "CATATAN",
+    "PENUTUP"
+  ],
+  "sources": [
+    {
+      "title": "Ollama Docs: Quickstart",
+      "url": "https://docs.ollama.com/quickstart"
+    },
+    {
+      "title": "Ollama: Download for Windows",
+      "url": "https://ollama.com/download/windows"
+    }
+  ],
+  "caption": "Jalankan model AI langsung di laptopmu sendiri, tanpa API key untuk Gemma 4 E2B. Di video ini: apa itu Ollama, satu perintah untuk mulai, dan batasan yang perlu kamu tahu. Model apa yang ingin kamu coba pertama? Tulis di komentar.",
+  "hashtags": [
+    "ollama",
+    "aiindonesia",
+    "modelailokal",
+    "edukasiai",
+    "teknologi"
+  ],
+  "scenes": [
+    {
+      "section": "HOOK",
+      "theme": "cream",
+      "label": "ai di laptopmu",
+      "narration": "Kamu bisa jalankan model *AI* langsung di laptopmu sendiri. Video ini menunjukkan caranya.",
+      "visual": {
+        "type": "title",
+        "big": "AI DI LAPTOPMU",
+        "sub": "jalan di komputer sendiri",
+        "chip": "OLLAMA"
+      }
+    },
+    {
+      "section": "APA ITU",
+      "theme": "navy",
+      "label": "kenalan dulu",
+      "narration": "Namanya *Ollama*. Ini aplikasi untuk mengunduh dan menjalankan model AI di komputermu sendiri.",
+      "visual": {
+        "type": "kinetic",
+        "word": "OLLAMA",
+        "sub": "AI jalan di komputermu"
+      }
+    },
+    {
+      "section": "APA ITU",
+      "theme": "cream",
+      "label": "pilih sistemmu",
+      "narration": "Ollama bisa diunduh untuk *macOS*, Windows, atau Linux. Kamu tinggal pilih sistem yang kamu pakai.",
+      "visual": {
+        "type": "grid",
+        "items": [
+          {
+            "name": "macOS",
+            "sub": "unduh Ollama",
+            "cue": "macOS"
+          },
+          {
+            "name": "Windows",
+            "sub": "unduh Ollama",
+            "cue": "Windows"
+          },
+          {
+            "name": "Linux",
+            "sub": "unduh Ollama",
+            "cue": "Linux"
+          }
+        ],
+        "note": "Pilih satu sesuai komputermu"
+      }
+    },
+    {
+      "section": "CARA",
+      "theme": "navy",
+      "label": "satu perintah",
+      "narration": "Setelah terpasang, ketik satu perintah: ollama run gemma empat e dua b. Perintah ini *mengunduh* model, lalu langsung memulai chat.",
+      "visual": {
+        "type": "terminal",
+        "title": "terminal",
+        "lines": [
+          {
+            "text": "ollama run gemma4:e2b"
+          }
+        ],
+        "note": "Unduh model dan mulai chat"
+      }
+    },
+    {
+      "section": "CARA",
+      "theme": "cream",
+      "label": "alurnya singkat",
+      "narration": "Jadi alurnya pendek. Pasang Ollama, jalankan perintahnya, lalu kamu bisa *ngobrol* dengan modelnya.",
+      "visual": {
+        "type": "steps",
+        "items": [
+          "Pasang Ollama",
+          "Jalankan perintahnya",
+          "Chat dengan modelnya"
+        ]
+      }
+    },
+    {
+      "section": "CATATAN",
+      "theme": "purple",
+      "label": "lokal atau cloud",
+      "narration": "Ada dua jalur. Model *lokal* jalan di komputermu, dan Gemma empat E dua B tidak butuh API key. Model *cloud* jalan di server Ollama, jadi tanpa unduhan dan cepat di komputer apa pun.",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "title": "Lokal",
+          "items": [
+            "Jalan di komputermu",
+            "Unduh model",
+            "Tanpa API key"
+          ]
+        },
+        "right": {
+          "title": "Cloud",
+          "items": [
+            "Jalan di server Ollama",
+            "Tanpa unduhan model",
+            "Cepat di komputer apa pun"
+          ]
+        }
+      }
+    },
+    {
+      "section": "CATATAN",
+      "theme": "cream",
+      "label": "batasannya jujur",
+      "narration": "Tapi ada batasnya. Kalau VRAM terbatas, Ollama bisa memakai *RAM* sistem, hanya saja responsnya bisa lebih lambat. Jadi mulai dari model kecil dulu.",
+      "visual": {
+        "type": "flow",
+        "from": "VRAM terbatas",
+        "fromSub": "komputer sendiri",
+        "via": "Ollama",
+        "to": [
+          "Pakai RAM sistem",
+          "Respons bisa lebih lambat"
+        ]
+      }
+    },
+    {
+      "section": "PENUTUP",
+      "theme": "navy",
+      "label": "giliran kamu",
+      "narration": "Model apa yang ingin kamu coba pertama di laptopmu? Tulis di komentar, dan follow *Edukasi AI* untuk tips berikutnya.",
+      "visual": {
+        "type": "cta",
+        "sub": "Model apa yang mau kamu coba?"
+      }
+    }
+  ],
+  "idea_id": "20261221-013"
+}
