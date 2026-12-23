@@ -1,0 +1,155 @@
+{
+  "slug": "20261223-cek-email-bocor-have-i-been-pwned",
+  "title": "Cara cek email dan password bocor dengan aman lewat Have I Been Pwned",
+  "topic": "Cek email dan password bocor dengan Have I Been Pwned",
+  "tool": "HaveIBeenPwned",
+  "sections": [
+    "APA ITU",
+    "CEK EMAIL",
+    "CARA KERJA",
+    "LANGKAH"
+  ],
+  "sources": [
+    {
+      "title": "Have I Been Pwned: Pwned Passwords",
+      "url": "https://haveibeenpwned.com/Passwords"
+    },
+    {
+      "title": "Have I Been Pwned: API v3",
+      "url": "https://haveibeenpwned.com/API/v3"
+    },
+    {
+      "title": "Helpdesk Geek: Cara cek email terkena data breach",
+      "url": "https://helpdeskgeek.com/check-email-data-breach/"
+    }
+  ],
+  "caption": "Emailmu mungkin pernah bocor, dan kamu bisa cek dengan aman. Pwned Passwords tidak mengirim password utuhmu, hanya 5 karakter awal hash. Kalau ada yang bocor: ganti password, pakai password unik, aktifkan 2FA. Kamu pernah cek emailmu di sana? Tulis di komentar.",
+  "hashtags": [
+    "keamanansiber",
+    "datableach",
+    "haveibeenpwned",
+    "edukasiai",
+    "keamanandigital"
+  ],
+  "scenes": [
+    {
+      "section": "APA ITU",
+      "theme": "cream",
+      "label": "cek bocoran data",
+      "narration": "Emailmu mungkin pernah *bocor*. Begini cara cek yang aman, tanpa menyerahkan passwordmu.",
+      "visual": {
+        "type": "title",
+        "big": "EMAILMU PERNAH BOCOR?",
+        "sub": "cek dengan aman",
+        "chip": "HAVE I BEEN PWNED"
+      }
+    },
+    {
+      "section": "APA ITU",
+      "theme": "navy",
+      "label": "situs resmi",
+      "narration": "Have I Been Pwned itu situs untuk cek apakah email atau password pernah ada di data *bocoran*. Ketik alamat resminya sendiri di browser, jangan dari tautan orang.",
+      "visual": {
+        "type": "repo",
+        "url": "haveibeenpwned.com/Passwords",
+        "name": "Pwned Passwords",
+        "desc": "Pwned Passwords memakai model k-anonymity, jadi password lengkap atau hash lengkapnya tidak dikirim ke layanan.",
+        "tags": [
+          "k-anonymity",
+          "SHA-1",
+          "API"
+        ],
+        "meta": "ketik alamat sendiri"
+      }
+    },
+    {
+      "section": "CEK EMAIL",
+      "theme": "cream",
+      "label": "cek email",
+      "narration": "Cek email itu gampang. *Ketik* alamat situsnya sendiri, masukkan emailmu, lalu baca hasilnya.",
+      "visual": {
+        "type": "steps",
+        "items": [
+          "Ketik alamat situs resminya sendiri",
+          "Masukkan emailmu",
+          "Baca hasilnya"
+        ]
+      }
+    },
+    {
+      "section": "CEK EMAIL",
+      "theme": "navy",
+      "label": "jangan panik",
+      "narration": "Kalau emailmu muncul, jangan panik. Menurut satu panduan, itu *tidak otomatis* berarti inbox diakses orang lain. Tapi anggap saja peringatan.",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "title": "Muncul di daftar",
+          "items": [
+            "Emailmu ada di bocoran",
+            "Tetap waspada"
+          ]
+        },
+        "right": {
+          "title": "Belum tentu",
+          "items": [
+            "Inbox diakses orang lain"
+          ]
+        }
+      }
+    },
+    {
+      "section": "CARA KERJA",
+      "theme": "cream",
+      "label": "cek password",
+      "narration": "Cek password beda. Password di-hash di perangkatmu, lalu cuma *lima karakter* awal hash S H A satu yang dikirim.",
+      "visual": {
+        "type": "flow",
+        "from": "Passwordmu",
+        "fromSub": "di-hash di perangkatmu",
+        "via": "5 karakter awal hash",
+        "to": [
+          "Daftar sufiks yang cocok",
+          "Dibandingkan di sisimu"
+        ]
+      }
+    },
+    {
+      "section": "CARA KERJA",
+      "theme": "purple",
+      "label": "k-anonymity",
+      "narration": "Layanan membalas daftar sufiks yang cocok, dan perbandingan penuh terjadi di sisimu. Inilah *k anonimiti*. Pencarian email lewat API memakai enam karakter.",
+      "visual": {
+        "type": "stat",
+        "value": "5",
+        "label": "karakter awal hash dikirim",
+        "sub": "pencarian email: 6 karakter"
+      }
+    },
+    {
+      "section": "LANGKAH",
+      "theme": "cream",
+      "label": "langkah lanjut",
+      "narration": "Kalau passwordmu bocor, *ganti* sekarang. Pakai password unik di tiap akun, dan aktifkan verifikasi dua langkah, atau dua F A.",
+      "visual": {
+        "type": "steps",
+        "items": [
+          "Ganti password yang bocor",
+          "Pakai password unik tiap akun",
+          "Aktifkan 2FA"
+        ]
+      }
+    },
+    {
+      "section": "LANGKAH",
+      "theme": "navy",
+      "label": "penutup",
+      "narration": "Cek emailmu hari ini. Follow Edukasi AI, dan tulis di komentar: kamu pernah kena *bocor*?",
+      "visual": {
+        "type": "cta",
+        "sub": "Kamu pernah cek emailmu? Tulis di komentar."
+      }
+    }
+  ],
+  "idea_id": "20261221-015"
+}

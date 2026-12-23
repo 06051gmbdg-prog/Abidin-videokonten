@@ -1,0 +1,4 @@
+{
+  "title": "Cara cek email dan password bocor dengan aman lewat Have I Been Pwned",
+  "caption": "Emailmu mungkin pernah bocor, dan kamu bisa cek dengan aman. Pwned Passwords tidak mengirim password utuhmu, hanya 5 karakter awal hash. Kalau ada yang bocor: ganti password, pakai password unik, aktifkan 2FA. Kamu pernah cek emailmu di sana? Tulis di komentar.\n\nSumber:\n- Have I Been Pwned: Pwned Passwords: https://haveibeenpwned.com/Passwords\n- Have I Been Pwned: API v3: https://haveibeenpwned.com/API/v3\n- Helpdesk Geek: Cara cek email terkena data breach: https://helpdeskgeek.com/check-email-data-breach/\n\nDibuat dengan bantuan AI. Informasi umum untuk edukasi.\n\n#keamanansiber #datableach #haveibeenpwned #edukasiai #keamanandigital #abidinai"
+}
