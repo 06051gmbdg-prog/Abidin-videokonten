@@ -138,5 +138,19 @@
       }
     ],
     "failed": []
+  },
+  {
+    "date": "2026-12-24",
+    "slug": "20261224-rag-ai-ujian-open-book",
+    "topic": "Cara kerja RAG (Retrieval-Augmented Generation)",
+    "idea_id": "20261221-017",
+    "posts": [
+      {
+        "target": "facebook-edukasi-ai",
+        "id": "6b2d4145780f48bf2a69fd45",
+        "dueAt": "2026-12-24T16:14:01.591Z"
+      }
+    ],
+    "failed": []
   }
 ]

@@ -768,7 +768,7 @@
   },
   {
     "id": "20261221-017",
-    "status": "new",
+    "status": "used",
     "researched_at": "2026-12-21",
     "topic": "RAG: AI ujian open-book dengan dokumenmu",
     "tool": "",
@@ -808,7 +808,8 @@
         "title": "Understanding Retrieval Augmented Generation - AWS Prescriptive Guidance",
         "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/retrieval-augmented-generation-options/what-is-rag.html"
       }
-    ]
+    ],
+    "used_slug": "20261224-rag-ai-ujian-open-book"
   },
   {
     "id": "20261221-018",

@@ -1,0 +1,4 @@
+{
+  "title": "RAG: AI ujian open-book dengan dokumenmu",
+  "caption": "AI ujian open-book: begini cara kerja RAG. Embedding menangkap makna teks, konten relevan diambil dari datamu, lalu ditambahkan ke prompt sebelum dikirim ke LLM. Dokumen apa yang ingin kamu tanyakan ke AI? Tulis di komentar.\n\nSumber:\n- Microsoft Learn: Retrieval-augmented generation (RAG): https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation\n- AWS Prescriptive Guidance: What is RAG?: https://docs.aws.amazon.com/prescriptive-guidance/latest/retrieval-augmented-generation-options/what-is-rag.html\n\nDibuat dengan bantuan AI. Informasi umum untuk edukasi.\n\n#rag #llm #embedding #aiindonesia #edukasiai #abidinai"
+}

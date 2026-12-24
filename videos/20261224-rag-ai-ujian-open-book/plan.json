@@ -1,0 +1,159 @@
+{
+  "slug": "20261224-rag-ai-ujian-open-book",
+  "title": "RAG: AI ujian open-book dengan dokumenmu",
+  "topic": "Cara kerja RAG (Retrieval-Augmented Generation)",
+  "tool": "RAG",
+  "sections": [
+    "HOOK",
+    "APA ITU",
+    "CARA KERJA",
+    "PENUTUP"
+  ],
+  "sources": [
+    {
+      "title": "Microsoft Learn: Retrieval-augmented generation (RAG)",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation"
+    },
+    {
+      "title": "AWS Prescriptive Guidance: What is RAG?",
+      "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/retrieval-augmented-generation-options/what-is-rag.html"
+    }
+  ],
+  "caption": "AI ujian open-book: begini cara kerja RAG. Embedding menangkap makna teks, konten relevan diambil dari datamu, lalu ditambahkan ke prompt sebelum dikirim ke LLM. Dokumen apa yang ingin kamu tanyakan ke AI? Tulis di komentar.",
+  "hashtags": [
+    "rag",
+    "llm",
+    "embedding",
+    "aiindonesia",
+    "edukasiai"
+  ],
+  "scenes": [
+    {
+      "section": "HOOK",
+      "theme": "cream",
+      "label": "rag dalam 1 menit",
+      "narration": "AI ujian *open-book*: begini cara kerja *RAG*. Kamu akan lihat alurnya, dari dokumen sampai jawaban.",
+      "visual": {
+        "type": "title",
+        "big": "RAG",
+        "sub": "AI ujian open-book",
+        "chip": "EDUKASI AI"
+      }
+    },
+    {
+      "section": "APA ITU",
+      "theme": "navy",
+      "label": "apa itu rag",
+      "narration": "RAG adalah pola yang menggabungkan *pencarian* dengan L L M. Tujuannya, respons berlandaskan *data kita*.",
+      "visual": {
+        "type": "kinetic",
+        "word": "OPEN-BOOK",
+        "sub": "pencarian + L L M"
+      }
+    },
+    {
+      "section": "APA ITU",
+      "theme": "cream",
+      "label": "kenapa perlu",
+      "narration": "Kenapa perlu? L L M dilatih dengan data publik saat pelatihan. Seperti mahasiswa yang hanya ingat *materi lama*. Untuk dokumen pribadi atau informasi terbaru, itu *tidak selalu cukup*.",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "title": "Tanpa RAG",
+          "items": [
+            "Ingat materi lama",
+            "Data publik saat pelatihan",
+            "Tak selalu cukup untuk dokumen pribadi"
+          ]
+        },
+        "right": {
+          "title": "Dengan RAG",
+          "items": [
+            "Buka catatan dulu",
+            "Respons berlandaskan data kita"
+          ]
+        }
+      }
+    },
+    {
+      "section": "CARA KERJA",
+      "theme": "navy",
+      "label": "alur rag",
+      "narration": "Alurnya tiga langkah. Teks diubah jadi *embedding*, konten relevan *diambil*, lalu masuk ke prompt.",
+      "visual": {
+        "type": "flow",
+        "from": "Dokumenmu",
+        "fromSub": "teks",
+        "via": "RAG",
+        "to": [
+          "Embedding",
+          "Konten relevan",
+          "Prompt"
+        ]
+      }
+    },
+    {
+      "section": "CARA KERJA",
+      "theme": "cream",
+      "label": "langkah 1",
+      "narration": "Pertama, *embedding*: representasi numerik dari teks yang menangkap makna. Embedding itu disimpan di *vector database*.",
+      "visual": {
+        "type": "grid",
+        "items": [
+          {
+            "name": "Embedding",
+            "sub": "angka yang menangkap makna teks",
+            "tag": "LANGKAH 1",
+            "cue": "embedding"
+          },
+          {
+            "name": "Vector database",
+            "sub": "tempat menyimpan embedding",
+            "cue": "vector database"
+          }
+        ]
+      }
+    },
+    {
+      "section": "CARA KERJA",
+      "theme": "navy",
+      "label": "langkah 2",
+      "narration": "Kedua, saat kamu bertanya, RAG *mengambil* konten relevan dari datamu. Ini momen si mahasiswa *membuka catatan*.",
+      "visual": {
+        "type": "steps",
+        "items": [
+          "Kamu mengajukan pertanyaan",
+          "RAG mengambil konten relevan",
+          "Konten berasal dari datamu"
+        ]
+      }
+    },
+    {
+      "section": "CARA KERJA",
+      "theme": "purple",
+      "label": "langkah 3",
+      "narration": "Ketiga, hasil pencarian itu *ditambahkan ke prompt* yang berisi pertanyaanmu. Baru semuanya dikirim ke L L M, yang menjawab dengan *catatan* di tangan.",
+      "visual": {
+        "type": "flow",
+        "from": "Pertanyaan",
+        "fromSub": "isi prompt",
+        "via": "+ konteks",
+        "to": [
+          "Prompt",
+          "L L M"
+        ]
+      }
+    },
+    {
+      "section": "PENUTUP",
+      "theme": "cream",
+      "label": "penutup",
+      "narration": "Jadi RAG itu seperti ujian open-book untuk AI: buka catatan dulu, baru menjawab. Follow *Edukasi AI*, dan tulis di komentar: dokumen apa yang ingin kamu tanyakan ke AI?",
+      "visual": {
+        "type": "cta",
+        "sub": "Dokumen apa yang mau kamu tanyakan ke AI?"
+      }
+    }
+  ],
+  "idea_id": "20261221-017"
+}
