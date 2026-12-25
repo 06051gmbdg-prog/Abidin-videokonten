@@ -813,7 +813,7 @@
   },
   {
     "id": "20261221-018",
-    "status": "new",
+    "status": "used",
     "researched_at": "2026-12-21",
     "topic": "README profil GitHub: halaman depan portofolio pemula",
     "tool": "GitHub profile README",
@@ -857,6 +857,7 @@
         "title": "About your profile - GitHub Docs",
         "url": "https://docs.github.com/en/account-and-profile/concepts/personal-profile"
       }
-    ]
+    ],
+    "used_slug": "20261225-readme-profil-github-pemula"
   }
 ]

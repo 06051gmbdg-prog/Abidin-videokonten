@@ -1,0 +1,165 @@
+{
+  "slug": "20261225-readme-profil-github-pemula",
+  "title": "Cara membuat README profil GitHub sebagai halaman depan portofolio",
+  "topic": "README profil GitHub untuk pemula",
+  "tool": "Profile README",
+  "sections": [
+    "PEMBUKA",
+    "APA ITU",
+    "ISI",
+    "LANGKAH",
+    "PRIVASI"
+  ],
+  "sources": [
+    {
+      "title": "GitHub Docs: Managing your profile README",
+      "url": "https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme"
+    },
+    {
+      "title": "GitHub Docs: Using your GitHub profile to enhance your resume",
+      "url": "https://docs.github.com/en/account-and-profile/tutorials/using-your-github-profile-to-enhance-your-resume"
+    },
+    {
+      "title": "GitHub Docs: About your personal profile",
+      "url": "https://docs.github.com/en/account-and-profile/concepts/personal-profile"
+    }
+  ],
+  "caption": "Profil GitHub masih kosong? Ubah jadi halaman depan portofoliomu dengan profile README. Buat repo bernama sama dengan username, isi README.md, beri README di tiap proyek, dan jangan taruh data pribadi. Kamu mau menulis apa di README profilmu? Tulis di komentar.",
+  "hashtags": [
+    "github",
+    "portofolio",
+    "belajarcoding",
+    "programmerpemula",
+    "edukasiai"
+  ],
+  "scenes": [
+    {
+      "section": "PEMBUKA",
+      "theme": "cream",
+      "label": "profil github",
+      "narration": "Profil GitHub kosong? Ini *halaman depan* portofoliomu. Di video ini, kamu akan tahu cara mengisinya, langkah demi langkah.",
+      "visual": {
+        "type": "title",
+        "big": "PROFIL GITHUB",
+        "sub": "halaman depan portofoliomu",
+        "chip": "PEMULA"
+      }
+    },
+    {
+      "section": "APA ITU",
+      "theme": "navy",
+      "label": "apa itu profile readme",
+      "narration": "Namanya *profile README*. Ini file README yang tampil di halaman profilmu, kalau syaratnya terpenuhi.",
+      "visual": {
+        "type": "repo",
+        "url": "github.com/username/username",
+        "name": "username/username",
+        "desc": "README.md di root repositori yang namanya sama dengan username akan tampil di profil, asalkan ada isinya.",
+        "tags": [
+          "repositori",
+          "README.md",
+          "profil"
+        ],
+        "meta": "profile README"
+      }
+    },
+    {
+      "section": "ISI",
+      "theme": "cream",
+      "label": "bio vs readme",
+      "narration": "Dibanding bio, profile README lebih *fleksibel* untuk menampilkan keahlian dan minatmu.",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "title": "Bio",
+          "items": [
+            "Kurang fleksibel"
+          ]
+        },
+        "right": {
+          "title": "Profile README",
+          "items": [
+            "Lebih fleksibel",
+            "Tampilkan keahlian",
+            "Tampilkan minat"
+          ]
+        }
+      }
+    },
+    {
+      "section": "ISI",
+      "theme": "navy",
+      "label": "bisa pakai apa",
+      "narration": "Kamu bisa pakai GitHub Flavored Markdown. Ada *emoji*, gambar, bahkan GIF.",
+      "visual": {
+        "type": "grid",
+        "items": [
+          {
+            "name": "Emoji",
+            "sub": "pemanis teks",
+            "cue": "emoji"
+          },
+          {
+            "name": "Gambar",
+            "sub": "visual profilmu",
+            "cue": "gambar"
+          },
+          {
+            "name": "GIF",
+            "sub": "gambar bergerak",
+            "cue": "GIF"
+          }
+        ],
+        "note": "GitHub Flavored Markdown"
+      }
+    },
+    {
+      "section": "LANGKAH",
+      "theme": "cream",
+      "label": "tiga langkah",
+      "narration": "Langkah pertama, buat repositori dengan nama *sama* dengan username-mu. Kedua, buat file README.md di root repositori. Ketiga, pastikan file itu ada isinya.",
+      "visual": {
+        "type": "steps",
+        "items": [
+          "Buat repo bernama sama dengan username",
+          "Buat file README.md di root",
+          "Isi file itu, jangan kosong"
+        ]
+      }
+    },
+    {
+      "section": "LANGKAH",
+      "theme": "navy",
+      "label": "readme tiap proyek",
+      "narration": "Jangan lupa, tiap proyek juga butuh README. Itu tempat yang tepat untuk memberi *gambaran singkat* tentang proyekmu.",
+      "visual": {
+        "type": "title",
+        "big": "README PROYEK",
+        "sub": "gambaran singkat tiap proyek",
+        "chip": "TIAP REPO"
+      }
+    },
+    {
+      "section": "PRIVASI",
+      "theme": "purple",
+      "label": "peringatan privasi",
+      "narration": "Satu peringatan penting. Walau profil diset privat, README dan foto profil tetap terlihat *publik*. Jadi, jangan taruh data pribadi di README.",
+      "visual": {
+        "type": "kinetic",
+        "word": "PUBLIK",
+        "sub": "README tetap terlihat, walau profil privat"
+      }
+    },
+    {
+      "section": "PRIVASI",
+      "theme": "cream",
+      "label": "mulai sekarang",
+      "narration": "Jadi, buat repo, isi README, dan jaga privasimu. Follow untuk tips berikutnya, lalu tulis di komentar: kamu mau isi profilmu dengan apa?",
+      "visual": {
+        "type": "cta",
+        "sub": "Kamu mau isi profilmu dengan apa?"
+      }
+    }
+  ],
+  "idea_id": "20261221-018"
+}

@@ -152,5 +152,19 @@
       }
     ],
     "failed": []
+  },
+  {
+    "date": "2026-12-25",
+    "slug": "20261225-readme-profil-github-pemula",
+    "topic": "README profil GitHub untuk pemula",
+    "idea_id": "20261221-018",
+    "posts": [
+      {
+        "target": "facebook-edukasi-ai",
+        "id": "6b2dd8453b7750b7ea62092f",
+        "dueAt": "2026-12-25T12:00:00.000Z"
+      }
+    ],
+    "failed": []
   }
 ]
