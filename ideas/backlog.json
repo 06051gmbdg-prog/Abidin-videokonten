@@ -401,7 +401,7 @@
   },
   {
     "id": "20261214-009",
-    "status": "new",
+    "status": "used",
     "researched_at": "2026-12-14",
     "topic": "DNS: buku telepon internet, kenapa ketik nama bisa sampai ke situs",
     "tool": "",
@@ -441,7 +441,8 @@
         "title": "DNS records (Cloudflare Learning Center)",
         "url": "https://www.cloudflare.com/learning/dns/dns-records/"
       }
-    ]
+    ],
+    "used_slug": "20261226-dns-buku-telepon-internet"
   },
   {
     "id": "20261214-010",

@@ -166,5 +166,19 @@
       }
     ],
     "failed": []
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "20261226-dns-buku-telepon-internet",
+    "topic": "DNS sebagai buku telepon internet",
+    "idea_id": "20261214-009",
+    "posts": [
+      {
+        "target": "facebook-edukasi-ai",
+        "id": "6b2f263f20526577bb98fa0d",
+        "dueAt": "2026-12-26T12:00:00.000Z"
+      }
+    ],
+    "failed": []
   }
 ]

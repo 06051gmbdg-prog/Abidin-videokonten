@@ -1,0 +1,159 @@
+{
+  "slug": "20261226-dns-buku-telepon-internet",
+  "title": "DNS: buku telepon internet, kenapa ketik nama bisa sampai ke situs",
+  "topic": "DNS sebagai buku telepon internet",
+  "tool": "DNS",
+  "sections": [
+    "HOOK",
+    "APA ITU",
+    "CARA KERJA",
+    "TTL"
+  ],
+  "sources": [
+    {
+      "title": "Penjelasan DNS (domain name system)",
+      "url": "https://www.cloudflare.com/en-gb/learning/dns/what-is-dns/?r=1"
+    },
+    {
+      "title": "Penjelasan DNS record dan TTL",
+      "url": "https://www.cloudflare.com/learning/dns/dns-records/"
+    }
+  ],
+  "caption": "Internet punya buku telepon, dan ini cara membacanya. Browser jadi pencari nomor, resolver jadi pustakawan, root dan TLD jadi petunjuk rak, authoritative nameserver jadi kamus berisi alamat IP. Bagian mana dari DNS yang paling bikin kamu penasaran? Tulis di komentar.",
+  "hashtags": [
+    "dns",
+    "internet",
+    "edukasiai",
+    "belajarteknologi",
+    "jaringan"
+  ],
+  "scenes": [
+    {
+      "section": "HOOK",
+      "theme": "cream",
+      "label": "buku telepon internet",
+      "narration": "Internet punya *buku telepon*, dan ini cara membacanya, lengkap dengan analogi perpustakaan.",
+      "visual": {
+        "type": "title",
+        "big": "BUKU TELEPON INTERNET",
+        "sub": "cara membaca DNS",
+        "chip": "DNS"
+      }
+    },
+    {
+      "section": "APA ITU",
+      "theme": "navy",
+      "label": "apa itu dns",
+      "narration": "DNS, singkatan domain name system, adalah *buku telepon* internet. Tugasnya menghubungkan browser dengan situs web.",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "title": "Yang kamu pakai",
+          "items": [
+            "Nama domain"
+          ]
+        },
+        "right": {
+          "title": "Bukan",
+          "items": [
+            "Alamat IP"
+          ]
+        }
+      }
+    },
+    {
+      "section": "APA ITU",
+      "theme": "cream",
+      "label": "nama, bukan angka",
+      "narration": "Berkat DNS, kamu cukup memakai *nama domain* untuk membuka situs, bukan alamat I P.",
+      "visual": {
+        "type": "kinetic",
+        "word": "DOMAIN",
+        "sub": "bukan alamat IP"
+      }
+    },
+    {
+      "section": "CARA KERJA",
+      "theme": "navy",
+      "label": "analogi perpustakaan",
+      "narration": "Bayangkan browser adalah orang yang mencari nomor telepon. Dia bertanya ke *pustakawan*, namanya resolver.",
+      "visual": {
+        "type": "grid",
+        "items": [
+          {
+            "name": "Browser",
+            "sub": "pencari nomor",
+            "cue": "browser"
+          },
+          {
+            "name": "Resolver",
+            "sub": "pustakawan",
+            "cue": "pustakawan"
+          },
+          {
+            "name": "Root dan TLD",
+            "sub": "petunjuk rak"
+          },
+          {
+            "name": "Authoritative",
+            "sub": "kamus, jawaban akhir (IP)"
+          }
+        ],
+        "note": "Root, TLD, dan kamus menyusul"
+      }
+    },
+    {
+      "section": "CARA KERJA",
+      "theme": "cream",
+      "label": "petunjuk rak",
+      "narration": "Pustakawan menuju root server. Root membalas dengan alamat server T L D, misalnya dot com atau dot net. Itu *petunjuk rak* yang menyimpan informasi domainnya.",
+      "visual": {
+        "type": "flow",
+        "from": "Resolver",
+        "fromSub": "pustakawan",
+        "via": "Root server",
+        "to": [
+          "TLD .com",
+          "TLD .net"
+        ]
+      }
+    },
+    {
+      "section": "CARA KERJA",
+      "theme": "navy",
+      "label": "kamus jawaban akhir",
+      "narration": "Di rak yang tepat, ada authoritative nameserver. Ia seperti *kamus*: menerjemahkan nama menjadi definisinya, yaitu alamat I P. Itulah jawaban akhirnya.",
+      "visual": {
+        "type": "steps",
+        "items": [
+          "Browser mencari nama",
+          "Resolver bertanya ke root",
+          "Root menunjuk server TLD",
+          "Authoritative memberi IP"
+        ]
+      }
+    },
+    {
+      "section": "TTL",
+      "theme": "purple",
+      "label": "ttl pada record",
+      "narration": "Satu hal lagi. Setiap DNS record punya *TTL*, time to live. Nilainya menunjukkan seberapa sering server menyegarkan record itu.",
+      "visual": {
+        "type": "kinetic",
+        "word": "TTL",
+        "sub": "seberapa sering record disegarkan"
+      }
+    },
+    {
+      "section": "TTL",
+      "theme": "cream",
+      "label": "ikuti dan komentar",
+      "narration": "Sekarang kamu tahu cara membaca buku telepon internet. Follow Edukasi AI untuk penjelasan berikutnya. Bagian mana yang paling bikin penasaran? Tulis di *komentar*.",
+      "visual": {
+        "type": "cta",
+        "sub": "Bagian DNS mana yang paling bikin kamu penasaran?"
+      }
+    }
+  ],
+  "idea_id": "20261214-009"
+}

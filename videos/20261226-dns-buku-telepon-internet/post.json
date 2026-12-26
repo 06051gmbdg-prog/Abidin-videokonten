@@ -1,0 +1,4 @@
+{
+  "title": "DNS: buku telepon internet, kenapa ketik nama bisa sampai ke situs",
+  "caption": "Internet punya buku telepon, dan ini cara membacanya. Browser jadi pencari nomor, resolver jadi pustakawan, root dan TLD jadi petunjuk rak, authoritative nameserver jadi kamus berisi alamat IP. Bagian mana dari DNS yang paling bikin kamu penasaran? Tulis di komentar.\n\nSumber:\n- Penjelasan DNS (domain name system): https://www.cloudflare.com/en-gb/learning/dns/what-is-dns/?r=1\n- Penjelasan DNS record dan TTL: https://www.cloudflare.com/learning/dns/dns-records/\n\nDibuat dengan bantuan AI. Informasi umum untuk edukasi.\n\n#dns #internet #edukasiai #belajarteknologi #jaringan #abidinai"
+}
