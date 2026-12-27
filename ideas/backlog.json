@@ -446,7 +446,7 @@
   },
   {
     "id": "20261214-010",
-    "status": "new",
+    "status": "used",
     "researched_at": "2026-12-14",
     "topic": "Aturan backup 3-2-1 untuk file tugas dan skripsi",
     "tool": "",
@@ -486,7 +486,8 @@
         "title": "Back Up Business Data (CISA)",
         "url": "https://www.cisa.gov/audiences/small-and-medium-businesses/secure-your-business/back-up-business-data"
       }
-    ]
+    ],
+    "used_slug": "20261227-aturan-backup-3-2-1-mahasiswa"
   },
   {
     "id": "20261214-011",

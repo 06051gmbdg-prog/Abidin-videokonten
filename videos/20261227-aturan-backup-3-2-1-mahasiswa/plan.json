@@ -1,0 +1,158 @@
+{
+  "slug": "20261227-aturan-backup-3-2-1-mahasiswa",
+  "title": "Aturan backup 3-2-1 untuk file tugas dan skripsi",
+  "topic": "Backup 3-2-1 untuk mahasiswa",
+  "tool": "Backup 3-2-1",
+  "sections": [
+    "MASALAH",
+    "APA ITU",
+    "ISI ATURAN",
+    "OTOMATIS",
+    "PENUTUP"
+  ],
+  "sources": [
+    {
+      "title": "CISA: Data Backup Options",
+      "url": "https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf"
+    },
+    {
+      "title": "CISA: Back Up Business Data",
+      "url": "https://www.cisa.gov/audiences/small-and-medium-businesses/secure-your-business/back-up-business-data"
+    }
+  ],
+  "caption": "Laptop rusak malam ini, file skripsimu masih aman? Pakai aturan 3-2-1: tiga salinan, dua jenis media, satu salinan di luar lokasi. Satu salinan saja belum tentu cukup. File skripsimu sekarang tersimpan di berapa tempat? Tulis di komentar.",
+  "hashtags": [
+    "backupdata",
+    "tipsmahasiswa",
+    "skripsi",
+    "keamanandata",
+    "edukasi"
+  ],
+  "scenes": [
+    {
+      "section": "MASALAH",
+      "theme": "cream",
+      "label": "file tugas",
+      "narration": "Laptop rusak malam ini, file skripsimu masih *aman*? Tenang, ada aturan sederhana yang bisa kamu pakai sekarang.",
+      "visual": {
+        "type": "title",
+        "big": "FILE KAMU AMAN?",
+        "sub": "tugas dan skripsi",
+        "chip": "BACKUP"
+      }
+    },
+    {
+      "section": "APA ITU",
+      "theme": "navy",
+      "label": "aturan backup",
+      "narration": "Namanya aturan *tiga dua satu*. Aturan ini disarankan oleh C I S A untuk menjaga file penting.",
+      "visual": {
+        "type": "kinetic",
+        "word": "3-2-1",
+        "sub": "aturan backup"
+      }
+    },
+    {
+      "section": "APA ITU",
+      "theme": "cream",
+      "label": "angka tiga",
+      "narration": "Angka *tiga* artinya tiga salinan. Satu file utama, ditambah dua salinan cadangan.",
+      "visual": {
+        "type": "stat",
+        "value": "3",
+        "label": "salinan file penting",
+        "sub": "1 utama + 2 cadangan"
+      }
+    },
+    {
+      "section": "ISI ATURAN",
+      "theme": "navy",
+      "label": "angka dua",
+      "narration": "Angka *dua* artinya dua jenis media berbeda. Misalnya file di laptop, salinannya di flashdisk atau hard disk. Bahayanya beda, jadi perlindungannya juga beda.",
+      "visual": {
+        "type": "grid",
+        "items": [
+          {
+            "name": "Laptop",
+            "sub": "file utama",
+            "tag": "MEDIA 1",
+            "cue": "laptop"
+          },
+          {
+            "name": "Flashdisk / Hard disk",
+            "sub": "salinan cadangan",
+            "tag": "MEDIA 2",
+            "cue": "flashdisk"
+          }
+        ],
+        "note": "dua jenis media berbeda"
+      }
+    },
+    {
+      "section": "ISI ATURAN",
+      "theme": "purple",
+      "label": "angka satu",
+      "narration": "Angka *satu* artinya satu salinan di luar lokasi. Contohnya di cloud, jadi tidak semua file ada di satu tempat.",
+      "visual": {
+        "type": "flow",
+        "from": "File skripsi",
+        "fromSub": "salin sesuai 3-2-1",
+        "via": "Aturan 3-2-1",
+        "to": [
+          "Laptop (utama)",
+          "Flashdisk / hard disk",
+          "Cloud (offsite)"
+        ]
+      }
+    },
+    {
+      "section": "ISI ATURAN",
+      "theme": "cream",
+      "label": "satu saja kurang",
+      "narration": "Jangan puas dengan satu salinan saja. Satu file backup *mungkin tidak cukup* untuk mengamankan informasimu.",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "title": "Satu salinan",
+          "items": [
+            "Hanya satu cadangan",
+            "Mungkin tidak cukup"
+          ]
+        },
+        "right": {
+          "title": "Aturan 3-2-1",
+          "items": [
+            "3 salinan",
+            "2 jenis media",
+            "1 di luar lokasi"
+          ]
+        }
+      }
+    },
+    {
+      "section": "OTOMATIS",
+      "theme": "navy",
+      "label": "backup rutin",
+      "narration": "Biar tidak lupa, pilih backup yang *otomatis* dan teratur. Backup rutin membantu melindungi dari ransomware dan malware.",
+      "visual": {
+        "type": "steps",
+        "items": [
+          "Pilih backup otomatis",
+          "Jalankan secara teratur",
+          "Lindungi dari ransomware dan malware"
+        ]
+      }
+    },
+    {
+      "section": "PENUTUP",
+      "theme": "cream",
+      "label": "ajakan",
+      "narration": "Ingat, tiga salinan, dua media, satu di luar lokasi. *Follow* Edukasi AI untuk tips lainnya, dan tulis di komentar: file skripsimu sekarang tersimpan di berapa tempat?",
+      "visual": {
+        "type": "cta",
+        "sub": "File skripsimu ada di berapa tempat? Tulis di komentar."
+      }
+    }
+  ],
+  "idea_id": "20261214-010"
+}
