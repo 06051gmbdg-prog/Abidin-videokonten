@@ -861,5 +861,273 @@
       }
     ],
     "used_slug": "20261225-readme-profil-github-pemula"
+  },
+  {
+    "id": "20261228-019",
+    "status": "new",
+    "researched_at": "2026-12-28",
+    "topic": "tldr-pages: contekan perintah terminal yang manusiawi",
+    "tool": "tldr-pages",
+    "pillar": "tool-gratis",
+    "hook": "Manual terminal bikin pusing? Pakai contekan ini saja",
+    "angle": "Bandingkan halaman 'man tar' yang panjang dengan 'tldr tar' yang hanya berisi contoh praktis. Tunjukkan cara install dan pakainya dalam 2 perintah.",
+    "why_now": "Menjelang tahun baru banyak pemula menyusun target belajar terminal. Repo resminya juga masih aktif, terakhir diperbarui akhir Desember 2026.",
+    "score": 8,
+    "facts": [
+      {
+        "claim": "tldr-pages adalah kumpulan halaman bantuan untuk tool command-line yang dikelola komunitas, sebagai pelengkap man page yang lebih sederhana.",
+        "source_url": "https://github.com/tldr-pages/tldr"
+      },
+      {
+        "claim": "Halaman tldr berfokus pada contoh praktis untuk perintah umum di UNIX, Linux, macOS, Windows, Android, dan lainnya.",
+        "source_url": "https://github.com/tldr-pages/tldr/tree/main"
+      },
+      {
+        "claim": "Instalasi bisa lewat 'npm install -g tldr' atau 'winget install tldr-pages.tlrc'.",
+        "source_url": "https://github.com/tldr-pages/tldr/tree/main"
+      },
+      {
+        "claim": "Setelah terpasang, ketik 'tldr tar' sebagai ganti 'man tar' untuk bantuan yang lebih mudah dibaca.",
+        "source_url": "https://github.com/tldr-pages/tldr/tree/main"
+      },
+      {
+        "claim": "Semua halaman ditulis dalam Markdown dan perubahan dikirim lewat pull request, jadi pemula bisa ikut berkontribusi.",
+        "source_url": "https://github.com/tldr-pages/tldr"
+      }
+    ],
+    "sources": [
+      {
+        "title": "tldr-pages/tldr (GitHub)",
+        "url": "https://github.com/tldr-pages/tldr"
+      },
+      {
+        "title": "tldr-pages/tldr README (main)",
+        "url": "https://github.com/tldr-pages/tldr/tree/main"
+      },
+      {
+        "title": "tldr pages organization (GitHub)",
+        "url": "https://github.com/tldr-pages"
+      }
+    ]
+  },
+  {
+    "id": "20261228-020",
+    "status": "new",
+    "researched_at": "2026-12-28",
+    "topic": "Excalidraw: papan tulis digital gratis untuk diagram tugas dan presentasi",
+    "tool": "Excalidraw",
+    "pillar": "tool-gratis",
+    "hook": "Diagram tugasmu jelek? Pakai whiteboard gratis ini",
+    "angle": "Tunjukkan cara membuat diagram bergaya sketsa tangan di browser tanpa akun. Lalu ekspor ke PNG atau SVG, dan ubah teks Mermaid jadi diagram lewat CLI.",
+    "why_now": "Repo resminya masih aktif diperbarui dan sudah punya CLI untuk terminal, skrip, dan AI agent. Cocok untuk pelajar yang butuh diagram cepat untuk laporan dan README.",
+    "score": 7,
+    "facts": [
+      {
+        "claim": "Excalidraw adalah papan tulis virtual open source bergaya gambar tangan, kolaboratif, dan terenkripsi end-to-end.",
+        "source_url": "https://github.com/excalidraw/excalidraw"
+      },
+      {
+        "claim": "Kamu bisa membuat sketsa diagram atau wireframe langsung di excalidraw.com.",
+        "source_url": "https://github.com/excalidraw/excalidraw"
+      },
+      {
+        "claim": "Definisi Mermaid bisa ditempel dan menjadi bentuk yang masih bisa diedit.",
+        "source_url": "https://github.com/excalidraw/excalidraw"
+      },
+      {
+        "claim": "CLI Excalidraw merender gambar dan mengonversi diagram Mermaid di komputer sendiri, gratis dan tanpa akun, misalnya dengan 'npx @excalidraw/cli render drawing.excalidraw --out drawing.png'.",
+        "source_url": "https://github.com/excalidraw/excalidraw"
+      },
+      {
+        "claim": "Repo excalidraw/excalidraw di halaman organisasi GitHub tercantum berlisensi MIT.",
+        "source_url": "https://github.com/excalidraw"
+      }
+    ],
+    "sources": [
+      {
+        "title": "excalidraw/excalidraw (GitHub)",
+        "url": "https://github.com/excalidraw/excalidraw"
+      },
+      {
+        "title": "Excalidraw organization (GitHub)",
+        "url": "https://github.com/excalidraw"
+      }
+    ]
+  },
+  {
+    "id": "20261228-021",
+    "status": "new",
+    "researched_at": "2026-12-28",
+    "topic": "Kenapa AI bisa ngarang jawaban (halusinasi) dan cara menyiasatinya",
+    "tool": "",
+    "pillar": "tips-ai",
+    "hook": "AI jawab yakin tapi salah? Ini penyebab sebenarnya",
+    "angle": "Pakai analogi ujian pilihan ganda: model dilatih dan dinilai agar menebak, bukan mengaku tidak tahu. Lalu beri 3 kebiasaan praktis: izinkan AI menjawab 'tidak tahu', minta sumber, dan cek fakta penting sendiri.",
+    "why_now": "Dipakai sebagai kebiasaan belajar akhir tahun: banyak mahasiswa dan pekerja pemula menyalin jawaban AI mentah-mentah. Penjelasan resminya berasal dari riset OpenAI yang sudah terbit.",
+    "score": 9,
+    "facts": [
+      {
+        "claim": "OpenAI berargumen bahwa model bahasa berhalusinasi karena pelatihan dan evaluasi standar memberi hadiah pada tebakan, bukan pada pengakuan ketidakpastian.",
+        "source_url": "https://openai.com/index/why-language-models-hallucinate/"
+      },
+      {
+        "claim": "Meski model makin canggih, mereka masih bisa memberi jawaban salah dengan penuh percaya diri.",
+        "source_url": "https://openai.com/index/why-language-models-hallucinate/"
+      },
+      {
+        "claim": "Menurut OpenAI, halusinasi tidak tak terhindarkan karena model bisa menahan diri (abstain) saat tidak yakin.",
+        "source_url": "https://openai.com/index/why-language-models-hallucinate/"
+      },
+      {
+        "claim": "Makalah risetnya menyamakan model dengan siswa yang menebak di soal ujian sulit, menghasilkan pernyataan yang masuk akal tetapi salah.",
+        "source_url": "https://arxiv.org/pdf/2509.04664"
+      },
+      {
+        "claim": "Makalah itu menyebut halusinasi tetap muncul bahkan pada sistem mutakhir dan merusak kepercayaan.",
+        "source_url": "https://arxiv.org/pdf/2509.04664"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Why language models hallucinate (OpenAI)",
+        "url": "https://openai.com/index/why-language-models-hallucinate/"
+      },
+      {
+        "title": "Why Language Models Hallucinate (arXiv)",
+        "url": "https://arxiv.org/pdf/2509.04664"
+      }
+    ]
+  },
+  {
+    "id": "20261228-022",
+    "status": "new",
+    "researched_at": "2026-12-28",
+    "topic": "Git commit: tombol 'save game' untuk kodemu",
+    "tool": "Git",
+    "pillar": "konsep-tech",
+    "hook": "Git itu bukan simpan file, tapi foto proyekmu",
+    "angle": "Pakai analogi save point di game: setiap commit adalah snapshot proyek, bukan sekadar daftar perubahan. Jelaskan alur edit, git add (staging), lalu git commit.",
+    "why_now": "Evergreen dan sangat berguna untuk pemula yang mau mulai portofolio di tahun baru. Konsep snapshot sering salah dipahami.",
+    "score": 8,
+    "facts": [
+      {
+        "claim": "Perintah git commit mengambil isi file yang sudah di-stage dengan git add dan merekamnya sebagai snapshot permanen baru di database.",
+        "source_url": "https://git-scm.com/book/en/v2/Appendix-C:-Git-Commands-Basic-Snapshotting"
+      },
+      {
+        "claim": "Pro Git menjelaskan bahwa Git memandang datanya sebagai serangkaian snapshot dari sebuah filesystem mini.",
+        "source_url": "https://people.cs.pitt.edu/~znati/Courses/cs2001/02-ReadingMaterial/ProGit.pdf"
+      },
+      {
+        "claim": "Alur dasar Git: kamu stage file, lalu commit untuk menyimpan snapshot itu secara permanen di direktori Git.",
+        "source_url": "https://people.cs.pitt.edu/~znati/Courses/cs2001/02-ReadingMaterial/ProGit.pdf"
+      },
+      {
+        "claim": "Perubahan yang belum di-commit bisa hilang atau rusak, tetapi snapshot yang sudah di-commit sangat sulit hilang.",
+        "source_url": "https://people.cs.pitt.edu/~znati/Courses/cs2001/02-ReadingMaterial/ProGit.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Git - Basic Snapshotting (Pro Git, git-scm.com)",
+        "url": "https://git-scm.com/book/en/v2/Appendix-C:-Git-Commands-Basic-Snapshotting"
+      },
+      {
+        "title": "Pro Git (salinan PDF)",
+        "url": "https://people.cs.pitt.edu/~znati/Courses/cs2001/02-ReadingMaterial/ProGit.pdf"
+      }
+    ]
+  },
+  {
+    "id": "20261228-023",
+    "status": "new",
+    "researched_at": "2026-12-28",
+    "topic": "Audit permission aplikasi Android dalam 1 menit",
+    "tool": "Android Privacy Dashboard",
+    "pillar": "keamanan-digital",
+    "hook": "Apakah aplikasi senter perlu akses mikrofonmu? Cek sekarang",
+    "angle": "Tunjukkan cara membuka Privacy dashboard di HP Android: lihat aplikasi mana yang mengakses kamera, mikrofon, dan lokasi, lalu cabut izin yang tidak perlu. Beri aturan sederhana: izin harus masuk akal dengan fungsi aplikasinya.",
+    "why_now": "Akhir tahun cocok untuk bersih-bersih HP. Aplikasi lama yang terlupakan sering masih menyimpan izin sensitif.",
+    "score": 8,
+    "facts": [
+      {
+        "claim": "Privacy dashboard Android menampilkan aplikasi mana yang mengakses data, izin apa yang dipakai, dan kapan aksesnya terjadi.",
+        "source_url": "https://support.google.com/android/answer/13530434?hl=en"
+      },
+      {
+        "claim": "Dari dashboard itu kamu bisa mengatur izin kamera, mikrofon, kalender, dan lainnya.",
+        "source_url": "https://support.google.com/android/answer/13530434?hl=en"
+      },
+      {
+        "claim": "Jalurnya: Settings > Security and Privacy atau Privacy > Privacy dashboard.",
+        "source_url": "https://support.google.com/android/answer/13530434?hl=en"
+      },
+      {
+        "claim": "Opsi izin Android meliputi mengizinkan saat aplikasi dipakai, hanya kali ini, atau tidak mengizinkan.",
+        "source_url": "https://www.android.com/safety/privacy/"
+      },
+      {
+        "claim": "Untuk lokasi, kamu bisa memilih berbagi lokasi perkiraan atau lokasi yang lebih presisi.",
+        "source_url": "https://www.android.com/safety/privacy/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Manage permissions from the privacy dashboard (Android Help)",
+        "url": "https://support.google.com/android/answer/13530434?hl=en"
+      },
+      {
+        "title": "Android privacy settings and permissions (android.com)",
+        "url": "https://www.android.com/safety/privacy/"
+      }
+    ]
+  },
+  {
+    "id": "20261228-024",
+    "status": "new",
+    "researched_at": "2026-12-28",
+    "topic": "Kontribusi open source pertama lewat label 'good first issue'",
+    "tool": "GitHub good first issue",
+    "pillar": "karier-skill",
+    "hook": "Portofolio kosong? Cari 'good first issue' di GitHub",
+    "angle": "Langkah praktis pemula: cari project lewat github.com/topics, filter label good first issue atau help wanted, baca panduan kontribusi, lalu ajukan pull request kecil. Pull request pertama boleh perbaikan dokumentasi.",
+    "why_now": "Pas untuk resolusi 2027: kontribusi nyata menambah isi portofolio tanpa harus membuat proyek besar dari nol.",
+    "score": 9,
+    "facts": [
+      {
+        "claim": "Banyak proyek open source memakai label good first issue atau help wanted agar kontributor baru mudah menemukan pekerjaan.",
+        "source_url": "https://docs.github.com/en/get-started/exploring-projects-on-github/finding-ways-to-contribute-to-open-source-on-github"
+      },
+      {
+        "claim": "Setiap proyek open source punya cara berbeda dalam menerima kontribusi.",
+        "source_url": "https://docs.github.com/en/get-started/exploring-projects-on-github/finding-ways-to-contribute-to-open-source-on-github"
+      },
+      {
+        "claim": "Kamu bisa menemukan proyek dan good first issue berdasarkan topik lewat github.com/topics, misalnya machine-learning.",
+        "source_url": "https://github.com/github/docs/blob/main/content/get-started/exploring-projects-on-github/finding-ways-to-contribute-to-open-source-on-github.md"
+      },
+      {
+        "claim": "GitHub menyarankan memeriksa apakah repositori masih aktif dipelihara sebelum mulai berkontribusi.",
+        "source_url": "https://github.com/github/docs/blob/main/content/get-started/exploring-projects-on-github/finding-ways-to-contribute-to-open-source-on-github.md"
+      },
+      {
+        "claim": "Jika mengerjakan issue tanpa label tersebut, sebaiknya tanya maintainer dulu apakah boleh membuka pull request.",
+        "source_url": "https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-open-source"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Finding ways to contribute to open source on GitHub (GitHub Docs)",
+        "url": "https://docs.github.com/en/get-started/exploring-projects-on-github/finding-ways-to-contribute-to-open-source-on-github"
+      },
+      {
+        "title": "Contributing to open source (GitHub Docs)",
+        "url": "https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-open-source"
+      },
+      {
+        "title": "finding-ways-to-contribute-to-open-source-on-github.md (github/docs)",
+        "url": "https://github.com/github/docs/blob/main/content/get-started/exploring-projects-on-github/finding-ways-to-contribute-to-open-source-on-github.md"
+      }
+    ]
   }
 ]
